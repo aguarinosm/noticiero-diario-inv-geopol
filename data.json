@@ -2,119 +2,99 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
-                "title": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542253",
-                "date": "Fri, 04 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "La sífilis no frena en las Américas: 3,6 millones de nuevas infecciones en 2025, un 21 % más que en 2022",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542251",
-                "date": "Fri, 04 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Meningitis en Gaza, Honduras, cannabis, precios de los alimentos… Las noticias del viernes",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542249",
-                "date": "Fri, 04 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Somalia: El Niño agrava las inundaciones y se disparan los casos sospechosos de cólera",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542248",
-                "date": "Fri, 04 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Nacido entre las inundaciones de Gaza: la ONU pide eliminar las barreras a la ayuda",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542247",
-                "date": "Fri, 04 Dec 2026 12:00:00 +0000"
+                "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
+                "link": "#",
+                "date": "2026-12-06"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Tres petroleros son atacados en el estrecho de Ormuz",
-                "link": "https://www.dw.com/es/tres-petroleros-son-atacados-en-el-estrecho-de-ormuz/a-80150199?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-05"
+                "title": "Irán asegura que cinco barcos petroleros se incendiaron en Ormuz",
+                "link": "https://www.dw.com/es/irán-asegura-que-cinco-barcos-petroleros-se-incendiaron-en-ormuz/a-80153043?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-06"
             },
             {
-                "title": "Coalición liderada por Arabia Saudita denuncia nuevo ataque de hutíes",
-                "link": "https://www.dw.com/es/coalición-liderada-por-arabia-saudita-denuncia-nuevo-ataque-de-hutíes/a-80149510?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-05"
+                "title": "Ucrania ataca con drones planta química cercana a Moscú",
+                "link": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-06"
             },
             {
-                "title": "Ucrania sufre nuevo ataque nocturno sobre Kiev y otras regiones",
-                "link": "https://www.dw.com/es/ucrania-sufre-nuevo-ataque-nocturno-sobre-kiev-y-otras-regiones/a-80148945?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-05"
+                "title": "Líbano: presidente llama al diálogo por protestas en favor de Hezbolá",
+                "link": "https://www.dw.com/es/líbano-presidente-llama-al-diálogo-por-protestas-en-favor-de-hezbolá/a-80152405?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-06"
             },
             {
-                "title": "Irán atribuye a fuego amigo derribo de F-16 de EE.UU. cerca de Ormuz",
-                "link": "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-05"
+                "title": "Israel mata a líder del brazo armado de Hamás en el norte de Gaza",
+                "link": "https://www.dw.com/es/israel-mata-a-líder-del-brazo-armado-de-hamás-en-el-norte-de-gaza/a-80152204?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-06"
             },
             {
-                "title": "Al menos 5 muertos y 14 heridos en ataque a mina en Pakistán",
-                "link": "https://www.dw.com/es/al-menos-5-muertos-y-14-heridos-en-ataque-a-mina-en-pakistán/a-80148170?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-05"
+                "title": "Minera Barrick confirma 8 muertos tras ataque al proyecto en Pakistán",
+                "link": "https://www.dw.com/es/minera-barrick-confirma-8-muertos-tras-ataque-al-proyecto-en-pakistán/a-80151891?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-06"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "El Ejército de EE UU se prepara para ejecutar a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
-                "link": "https://elpais.com/us/2026-12-05/nidal-hasan-el-primer-fusilamiento-militar-desde-la-segunda-guerra-mundial.html",
-                "date": "Sat, 05 Dec 2026 03:32:55 GMT"
+                "title": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
+                "link": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
+                "date": "Sun, 06 Dec 2026 04:30:01 GMT"
             },
             {
-                "title": "La historia de Eddie Slovik, el último soldado estadounidense fusilado por un pelotón en la Segunda Guerra Mundial",
-                "link": "https://elpais.com/us/2026-12-05/la-historia-de-eddie-slovik-el-ultimo-soldado-estadounidense-fusilado-por-un-peloton-en-la-segunda-guerra-mundial.html",
-                "date": "Sat, 05 Dec 2026 09:30:00 GMT"
+                "title": "Pedro Lacour: “En el gobierno ajustador de Milei, sí hay plata para los espías”",
+                "link": "https://elpais.com/argentina/2026-12-06/pedro-lacour-en-el-gobierno-ajustador-de-milei-si-hay-plata-para-los-espias.html",
+                "date": "Sun, 06 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Con un perro y cargado de panfletos y comida: la travesía del canadiense Steve Edwin Mylrea sobre el cielo de La Habana",
-                "link": "https://elpais.com/us/2026-12-05/con-un-perro-y-cargado-de-panfletos-y-comida-la-travesia-del-canadiense-steve-edwin-mylrea-sobre-el-cielo-de-la-habana.html",
-                "date": "Sat, 05 Dec 2026 09:30:00 GMT"
+                "title": "“Franco está ahora sonriendo”: por qué el universo MAGA celebra la victoria conservadora en España con alabanzas al dictador",
+                "link": "https://elpais.com/us/2026-12-06/franco-esta-ahora-sonriendo-por-que-el-universo-maga-celebra-la-victoria-conservadora-en-espana-con-alabanzas-al-dictador.html",
+                "date": "Sun, 06 Dec 2026 04:30:01 GMT"
             },
             {
-                "title": "“Me voy a morir”: un agente del ICE hiere de un disparo en el torso a un hombre en San Antonio, Texas",
-                "link": "https://elpais.com/us/migracion/2026-12-04/agentes-del-ice-disparan-e-hieren-a-una-persona-en-san-antonio-texas.html",
-                "date": "Sat, 05 Dec 2026 02:12:43 GMT"
+                "title": "El choque entre el ICE y los policías que se niegan a colaborar con la maquinaria de deportación de Trump",
+                "link": "https://elpais.com/us/migracion/2026-12-06/el-choque-entre-el-ice-y-los-policias-que-se-niegan-a-colaborar-con-la-maquinaria-de-deportacion-de-trump.html",
+                "date": "Sun, 06 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "El EZLN, una huella que perdura en la conciencia de México",
-                "link": "https://elpais.com/mexico/2026-12-05/el-ezln-una-huella-que-perdura-en-la-conciencia-de-mexico.html",
-                "date": "Sat, 05 Dec 2026 09:30:00 GMT"
+                "title": "Las contradicciones de Jensen Huang en el Congreso y el Senado comprometen su futuro en Nvidia",
+                "link": "https://elpais.com/us/2026-12-06/las-contradicciones-de-jensen-huang-en-el-congreso-y-el-senado-comprometen-su-futuro-en-nvidia.html",
+                "date": "Sun, 06 Dec 2026 04:30:01 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-05"
+                "date": "2026-12-06"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "China y Francia se comprometen a reforzar sus lazos económicos",
-                "link": "https://es.investing.com/news/economy-news/china-y-francia-se-comprometen-a-reforzar-sus-lazos-economicos-3954606",
-                "date": "2026-12-05 12:20:03"
+                "title": "Drones ucranianos atacan fábrica rusa mientras se intensifican los ataques",
+                "link": "https://es.investing.com/news/economy-news/drones-ucranianos-atacan-fabrica-rusa-mientras-se-intensifican-los-ataques-3954758",
+                "date": "2026-12-06 10:20:44"
             },
             {
-                "title": "Arabia Saudí recorta precios del petróleo para Asia en enero",
-                "link": "https://es.investing.com/news/economy-news/arabia-saudi-recorta-los-precios-del-petroleo-para-asia-en-enero-3954550",
-                "date": "2026-12-05 09:24:31"
+                "title": "China detecta problemas de cumplimiento en datos de IA en más del 60% de empresas",
+                "link": "https://es.investing.com/news/economy-news/china-detecta-problemas-de-cumplimiento-en-datos-de-ia-en-mas-del-60-de-empresas-3954755",
+                "date": "2026-12-06 09:42:12"
             },
             {
-                "title": "El plan económico de 10 años de Burnham enfrenta retos fiscales y de IA",
-                "link": "https://es.investing.com/news/economy-news/el-plan-economico-de-10-anos-de-burnham-enfrenta-retos-fiscales-y-de-ia-3954546",
-                "date": "2026-12-05 08:51:35"
+                "title": "Corea del Norte celebra el fortalecimiento de lazos con China tras la visita de Kim a Pekín",
+                "link": "https://es.investing.com/news/economy-news/corea-del-norte-celebra-el-fortalecimiento-de-lazos-con-china-tras-la-visita-de-kim-a-pekin-3954750",
+                "date": "2026-12-06 08:19:52"
             },
             {
-                "title": "Irán afirma que EE.UU. no logró ninguno de sus objetivos y alega que un F-16 fue derribado por otro avión estadounidense",
-                "link": "https://es.investing.com/news/economy-news/la-guerra-con-iran-amenaza-los-envios-de-petroleo-del-golfo-mientras-se-intensifica-la-diplomacia-regional-3954530",
-                "date": "2026-12-05 07:27:08"
+                "title": "Putin no considerará un acuerdo de paz en Ucrania antes de primavera",
+                "link": "https://es.investing.com/news/economy-news/putin-no-considerara-un-acuerdo-de-paz-en-ucrania-antes-de-primavera-3954727",
+                "date": "2026-12-06 05:08:41"
             },
             {
-                "title": "Japón estudia un programa de apoyo a hogares de 18.800 millones de dólares anuales",
-                "link": "https://es.investing.com/news/economy-news/japon-estudia-un-programa-de-apoyo-a-hogares-de-18800-millones-de-dolares-anuales-3954517",
-                "date": "2026-12-05 06:10:38"
+                "title": "Hegseth insta a Japón a aumentar el gasto en defensa",
+                "link": "https://es.investing.com/news/economy-news/hegseth-insta-a-japon-a-aumentar-el-gasto-en-defensa-3954723",
+                "date": "2026-12-06 04:20:41"
             }
         ],
         "💶 Economía Europea (BCE)": [
@@ -148,14 +128,14 @@
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-05"
+                "date": "2026-12-06"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-05"
+                "date": "2026-12-06"
             }
         ]
     }
