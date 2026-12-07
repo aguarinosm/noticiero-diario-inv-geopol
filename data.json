@@ -2,99 +2,119 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
-                "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
-                "link": "#",
-                "date": "2026-12-06"
+                "title": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542234",
+                "date": "Sun, 06 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542255",
+                "date": "Sat, 05 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542253",
+                "date": "Fri, 04 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "La sífilis no frena en las Américas: 3,6 millones de nuevas infecciones en 2025, un 21 % más que en 2022",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542251",
+                "date": "Fri, 04 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Meningitis en Gaza, Honduras, cannabis, precios de los alimentos… Las noticias del viernes",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542249",
+                "date": "Fri, 04 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Irán asegura que cinco barcos petroleros se incendiaron en Ormuz",
-                "link": "https://www.dw.com/es/irán-asegura-que-cinco-barcos-petroleros-se-incendiaron-en-ormuz/a-80153043?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-06"
+                "title": "Países bálticos: deportistas que se preparan para la guerra",
+                "link": "https://www.dw.com/es/países-bálticos-deportistas-que-se-preparan-para-la-guerra/a-80162490?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-07"
             },
             {
-                "title": "Ucrania ataca con drones planta química cercana a Moscú",
-                "link": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-06"
+                "title": "Histórico: 'La Bola Negra' recibe siete nominaciones a Globos de Oro",
+                "link": "https://www.dw.com/es/histórico-la-bola-negra-recibe-siete-nominaciones-a-globos-de-oro/a-80162345?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-07"
             },
             {
-                "title": "Líbano: presidente llama al diálogo por protestas en favor de Hezbolá",
-                "link": "https://www.dw.com/es/líbano-presidente-llama-al-diálogo-por-protestas-en-favor-de-hezbolá/a-80152405?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-06"
+                "title": "HRW acusa a EAU de entrenar a colombianos para la guerra en Sudán",
+                "link": "https://www.dw.com/es/hrw-acusa-a-eau-de-entrenar-a-colombianos-para-la-guerra-en-sudán/a-80162331?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-07"
             },
             {
-                "title": "Israel mata a líder del brazo armado de Hamás en el norte de Gaza",
-                "link": "https://www.dw.com/es/israel-mata-a-líder-del-brazo-armado-de-hamás-en-el-norte-de-gaza/a-80152204?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-06"
+                "title": "¿Quién es Ulrich Siegmund, el hombre que podría llevar a AfD al poder?",
+                "link": "https://www.dw.com/es/¿quién-es-ulrich-siegmund-el-hombre-que-podría-llevar-a-afd-al-poder/a-80160711?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-07"
             },
             {
-                "title": "Minera Barrick confirma 8 muertos tras ataque al proyecto en Pakistán",
-                "link": "https://www.dw.com/es/minera-barrick-confirma-8-muertos-tras-ataque-al-proyecto-en-pakistán/a-80151891?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-06"
+                "title": "Alemania: voluntariado juvenil en riesgo ante el servicio militar",
+                "link": "https://www.dw.com/es/alemania-voluntariado-juvenil-en-riesgo-ante-el-servicio-militar/a-80161648?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-07"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
-                "link": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
-                "date": "Sun, 06 Dec 2026 04:30:01 GMT"
+                "title": "La ONU se asoma al vértigo de la ingobernabilidad",
+                "link": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html",
+                "date": "Mon, 07 Dec 2026 04:45:01 GMT"
             },
             {
-                "title": "Pedro Lacour: “En el gobierno ajustador de Milei, sí hay plata para los espías”",
-                "link": "https://elpais.com/argentina/2026-12-06/pedro-lacour-en-el-gobierno-ajustador-de-milei-si-hay-plata-para-los-espias.html",
-                "date": "Sun, 06 Dec 2026 09:30:00 GMT"
+                "title": "El modelo Florida: lo que Ron DeSantis quiere exportar al Partido Republicano",
+                "link": "https://elpais.com/us/2026-12-07/el-modelo-florida-lo-que-ron-desantis-quiere-exportar-al-partido-republicano.html",
+                "date": "Mon, 07 Dec 2026 05:43:02 GMT"
             },
             {
-                "title": "“Franco está ahora sonriendo”: por qué el universo MAGA celebra la victoria conservadora en España con alabanzas al dictador",
-                "link": "https://elpais.com/us/2026-12-06/franco-esta-ahora-sonriendo-por-que-el-universo-maga-celebra-la-victoria-conservadora-en-espana-con-alabanzas-al-dictador.html",
-                "date": "Sun, 06 Dec 2026 04:30:01 GMT"
+                "title": "Aprender a caminar y a caerse: los amputados del terremoto en Venezuela se ponen de pie",
+                "link": "https://elpais.com/america/2026-12-07/aprender-a-caminar-y-a-caerse-los-amputados-del-terremoto-en-venezuela-se-ponen-de-pie.html",
+                "date": "Mon, 07 Dec 2026 05:36:52 GMT"
             },
             {
-                "title": "El choque entre el ICE y los policías que se niegan a colaborar con la maquinaria de deportación de Trump",
-                "link": "https://elpais.com/us/migracion/2026-12-06/el-choque-entre-el-ice-y-los-policias-que-se-niegan-a-colaborar-con-la-maquinaria-de-deportacion-de-trump.html",
-                "date": "Sun, 06 Dec 2026 09:30:00 GMT"
+                "title": "Sheinbaum mantiene un 68% de aprobación pese al desgaste de Morena",
+                "link": "https://elpais.com/mexico/2026-12-07/sheinbaum-mantiene-un-68-de-aprobacion-pese-al-desgaste-de-morena.html",
+                "date": "Mon, 07 Dec 2026 04:30:01 GMT"
             },
             {
-                "title": "Las contradicciones de Jensen Huang en el Congreso y el Senado comprometen su futuro en Nvidia",
-                "link": "https://elpais.com/us/2026-12-06/las-contradicciones-de-jensen-huang-en-el-congreso-y-el-senado-comprometen-su-futuro-en-nvidia.html",
-                "date": "Sun, 06 Dec 2026 04:30:01 GMT"
+                "title": "Más de 1.000 expulsados en cuatro meses: De la Espriella estrena su política migratoria con mano dura",
+                "link": "https://elpais.com/america-colombia/2026-12-07/mas-de-1000-expulsados-en-cuatro-meses-de-la-espriella-estrena-su-politica-migratoria-con-mano-dura.html",
+                "date": "Mon, 07 Dec 2026 09:30:00 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-06"
+                "date": "2026-12-07"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "Drones ucranianos atacan fábrica rusa mientras se intensifican los ataques",
-                "link": "https://es.investing.com/news/economy-news/drones-ucranianos-atacan-fabrica-rusa-mientras-se-intensifican-los-ataques-3954758",
-                "date": "2026-12-06 10:20:44"
+                "title": "Ingresos de Nigeria por exportación de combustible de aviación se duplican gracias a la refinería Dangote",
+                "link": "https://es.investing.com/news/economy-news/ingresos-de-nigeria-por-exportacion-de-combustible-de-aviacion-se-duplican-gracias-a-la-refineria-dangote-93CH-3956146",
+                "date": "2026-12-07 18:37:40"
             },
             {
-                "title": "China detecta problemas de cumplimiento en datos de IA en más del 60% de empresas",
-                "link": "https://es.investing.com/news/economy-news/china-detecta-problemas-de-cumplimiento-en-datos-de-ia-en-mas-del-60-de-empresas-3954755",
-                "date": "2026-12-06 09:42:12"
+                "title": "El próximo economista jefe del BCE pide una \"inflación sin preocupaciones\"",
+                "link": "https://es.investing.com/news/economy-news/el-proximo-economista-jefe-del-bce-pide-una-inflacion-sin-preocupaciones-3956097",
+                "date": "2026-12-07 17:58:55"
             },
             {
-                "title": "Corea del Norte celebra el fortalecimiento de lazos con China tras la visita de Kim a Pekín",
-                "link": "https://es.investing.com/news/economy-news/corea-del-norte-celebra-el-fortalecimiento-de-lazos-con-china-tras-la-visita-de-kim-a-pekin-3954750",
-                "date": "2026-12-06 08:19:52"
+                "title": "Salario mínimo en México sube 10.5% en 2027: ¿en cuánto queda, qué impacto tendrá?",
+                "link": "https://es.investing.com/news/economy-news/salario-minimo-en-mexico-sube-105-en-2027-en-cuanto-queda-que-impacto-tendra-3955986",
+                "date": "2026-12-07 15:12:09"
             },
             {
-                "title": "Putin no considerará un acuerdo de paz en Ucrania antes de primavera",
-                "link": "https://es.investing.com/news/economy-news/putin-no-considerara-un-acuerdo-de-paz-en-ucrania-antes-de-primavera-3954727",
-                "date": "2026-12-06 05:08:41"
+                "title": "Nvidia bajo escrutinio, decisión de la Fed y riesgos de la IA",
+                "link": "https://es.investing.com/news/economy-news/nvidia-bajo-escrutinio-decision-de-la-fed-y-riesgos-de-la-ia-3955120",
+                "date": "2026-12-07 08:57:02"
             },
             {
-                "title": "Hegseth insta a Japón a aumentar el gasto en defensa",
-                "link": "https://es.investing.com/news/economy-news/hegseth-insta-a-japon-a-aumentar-el-gasto-en-defensa-3954723",
-                "date": "2026-12-06 04:20:41"
+                "title": "Reynolds: las pruebas obligatorias de IA podrían limitar el acceso a modelos avanzados",
+                "link": "https://es.investing.com/news/economy-news/reynolds-las-pruebas-obligatorias-de-ia-podrian-limitar-el-acceso-a-modelos-avanzados-93CH-3954885",
+                "date": "2026-12-07 05:48:26"
             }
         ],
         "💶 Economía Europea (BCE)": [
@@ -128,14 +148,14 @@
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-06"
+                "date": "2026-12-07"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-06"
+                "date": "2026-12-07"
             }
         ]
     }
