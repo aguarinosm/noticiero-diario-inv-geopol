@@ -2,122 +2,132 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
+                "title": "Ucrania, agricultores, colonialismo… Las noticias del lunes",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542295",
+                "date": "Mon, 14 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "El Niño amenaza a más de dos millones de niños en Burundi",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542294",
+                "date": "Mon, 14 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "La violencia creciente en el Nilo Azul de Sudán desplaza a miles de personas",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542293",
+                "date": "Mon, 14 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542290",
+                "date": "Sun, 13 Dec 2026 12:00:00 +0000"
+            },
+            {
                 "title": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542284",
                 "date": "Sat, 12 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Ébola, hantavirus y el \"patógeno X\": quién coordina la respuesta cuando los virus traspasan fronteras",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542286",
-                "date": "Sat, 12 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "\"El mundo puede cambiar\": los niños toman la palabra en el 80º aniversario de UNICEF",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542291",
-                "date": "Fri, 11 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Desigualdad sanitaria, refugiados sin refugio, Ucrania, derechos humanos… Las noticias del viernes",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542288",
-                "date": "Fri, 11 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Ucrania: El número de víctimas civiles de la guerra aumenta un 60%",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542287",
-                "date": "Fri, 11 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Presidente Xi Jinping llega a Miami para participar de cumbre del G20",
-                "link": "https://www.dw.com/es/presidente-xi-jinping-llega-a-miami-para-participar-de-cumbre-del-g20/a-80214008?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-13"
+                "title": "Serbia declara estado de desastre por explosión y pide ayuda a la UE",
+                "link": "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-15"
             },
             {
-                "title": "Alemania: ¿tiene futuro la propuesta de deportar a los sin techo?",
-                "link": "https://www.dw.com/es/alemania-¿tiene-futuro-la-propuesta-de-deportar-a-los-sin-techo/a-80212805?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-13"
+                "title": "António Guterres deja cargo en la ONU “apesadumbrado” por conflictos",
+                "link": "https://www.dw.com/es/antónio-guterres-deja-cargo-en-la-onu-apesadumbrado-por-conflictos/a-80225201?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-15"
             },
             {
-                "title": "Ecologistas franceses se suman a candidatura presidencial de Mélenchon",
-                "link": "https://www.dw.com/es/ecologistas-franceses-se-suman-a-candidatura-presidencial-de-mélenchon/a-80213703?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-13"
+                "title": "Marruecos nombra por primera vez una embajadora ante Israel",
+                "link": "https://www.dw.com/es/marruecos-nombra-por-primera-vez-una-embajadora-ante-israel/a-80225052?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-15"
             },
             {
-                "title": "Israel reabrirá embajada en Irlanda y regresará embajadora a España",
-                "link": "https://www.dw.com/es/israel-reabrirá-embajada-en-irlanda-y-regresará-embajadora-a-españa/a-80213574?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-13"
+                "title": "Putin enfrenta críticas por la guerra en Ucrania en arranque del G20",
+                "link": "https://www.dw.com/es/putin-enfrenta-críticas-por-la-guerra-en-ucrania-en-arranque-del-g20/a-80224918?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-15"
             },
             {
-                "title": "Situación de Gaza es \"tragedia humana\", dice canciller israelí",
-                "link": "https://www.dw.com/es/situación-de-gaza-es-tragedia-humana-dice-canciller-israelí/a-80212915?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-13"
+                "title": "India busca aliados para disputar el dominio de tierras raras a China",
+                "link": "https://www.dw.com/es/india-busca-aliados-para-disputar-el-dominio-de-tierras-raras-a-china/a-80213862?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-15"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
-                "link": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
-                "date": "Sun, 13 Dec 2026 17:38:48 GMT"
+                "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
+                "link": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
+                "date": "Tue, 15 Dec 2026 01:07:07 GMT"
             },
             {
-                "title": "Un Trump debilitado trata de sacar músculo internacional en el G-20 de Florida",
-                "link": "https://elpais.com/internacional/2026-12-13/un-trump-mas-debil-en-ee-uu-trata-de-sacar-musculo-internacional-en-un-g-20-en-casa.html",
-                "date": "Sun, 13 Dec 2026 19:24:28 GMT"
+                "title": "Bruselas busca una solución para que no decaigan las sanciones contra casi 70 dirigentes del régimen venezolano",
+                "link": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+                "date": "Mon, 14 Dec 2026 18:13:50 GMT"
             },
             {
-                "title": "El año en que Venezuela cambió de manos y sigue a oscuras",
-                "link": "https://elpais.com/america/2026-12-13/el-ano-en-que-venezuela-cambio-de-manos-y-sigue-a-oscuras.html",
-                "date": "Sun, 13 Dec 2026 04:40:00 GMT"
+                "title": "Putin niega en el G-20 que la guerra en Ucrania sea “una invasión” y los líderes europeos le rebaten",
+                "link": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
+                "date": "Mon, 14 Dec 2026 19:24:15 GMT"
             },
             {
-                "title": "Ana Teresa Torres, historiadora: “Como sociedad que luchó, hay que aceptar que fuimos derrotados”",
-                "link": "https://elpais.com/america/2026-12-13/ana-teresa-torres-historiadora-como-sociedad-que-lucho-hay-que-aceptar-que-fuimos-derrotados.html",
-                "date": "Sun, 13 Dec 2026 09:30:00 GMT"
+                "title": "Al menos 13 muertos y 11 heridos en una masacre en Padilla, Cauca",
+                "link": "https://elpais.com/america-colombia/2026-12-14/varios-muertos-y-heridos-en-una-masacre-en-padilla-cauca.html",
+                "date": "Mon, 14 Dec 2026 17:00:57 GMT"
             },
             {
-                "title": "La dolorosa espera por justicia de las víctimas de un asesino serial en Tijuana: “Le truncó sus sueños”",
-                "link": "https://elpais.com/us/2026-12-13/la-dolorosa-espera-por-justicia-de-las-victimas-de-un-asesino-serial-en-tijuana-le-trunco-sus-suenos.html",
-                "date": "Sun, 13 Dec 2026 09:30:00 GMT"
+                "title": "Kast, un año después de arrasar en Chile con el 58%, rema contra la baja popularidad y una economía estancada",
+                "link": "https://elpais.com/chile/2026-12-14/kast-un-ano-despues-de-arrasar-en-chile-con-el-58-rema-contra-la-baja-popularidad-y-una-economia-estancada.html",
+                "date": "Mon, 14 Dec 2026 21:38:08 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-13"
+                "date": "2026-12-15"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "Vietnam eliminará los aranceles sobre los bienes industriales de EE.UU.",
-                "link": "https://es.investing.com/news/economy-news/vietnam-eliminara-los-aranceles-sobre-los-bienes-industriales-de-eeuu-3963501",
-                "date": "2026-12-13 15:30:08"
+                "title": "El Banco de la Reserva de Australia vendió 36 toneladas de oro en una reestructuración de reservas",
+                "link": "https://es.investing.com/news/economy-news/el-banco-de-la-reserva-de-australia-vendio-36-toneladas-de-oro-en-una-reestructuracion-de-cartera-3964956",
+                "date": "2026-12-14 23:32:52"
             },
             {
-                "title": "La guerra en Ucrania amenaza el comercio en el Mar Negro mientras Rusia avanza menos",
-                "link": "https://es.investing.com/news/economy-news/la-guerra-en-ucrania-amenaza-el-comercio-en-el-mar-negro-mientras-rusia-avanza-menos-3963472",
-                "date": "2026-12-13 09:52:02"
+                "title": "Coalición bipartidista de 24 estados demanda a la CFTC por regla de apuestas deportivas",
+                "link": "https://es.investing.com/news/economy-news/coalicion-bipartidista-de-24-estados-demanda-a-la-cftc-por-regla-de-apuestas-deportivas-3964938",
+                "date": "2026-12-14 22:43:45"
             },
             {
-                "title": "La turbulencia en el mercado eléctrico europeo aviva el temor a una crisis energética invernal",
-                "link": "https://es.investing.com/news/economy-news/la-turbulencia-en-los-mercados-electricos-europeos-agrava-el-temor-a-una-crisis-energetica-invernal-3963468",
-                "date": "2026-12-13 09:19:08"
+                "title": "Chile: BCCh pausaría en diciembre, ¿el mercado exagera alzas para 2027?",
+                "link": "https://es.investing.com/news/economy-news/chile-bcch-pausaria-en-diciembre-el-mercado-exagera-alzas-para-2027-3964927",
+                "date": "2026-12-14 22:22:14"
             },
             {
-                "title": "La guerra de Irán agrava la crisis energética mientras EE.UU. afirma haber cortado sus exportaciones de petróleo a China",
-                "link": "https://es.investing.com/news/economy-news/guerra-de-iran-agrava-crisis-energetica-eeuu-afirma-haber-cortado-sus-exportaciones-de-petroleo-a-china-3963457",
-                "date": "2026-12-13 06:30:55"
+                "title": "Colombia: Banrep elevaría tasa 25pb a 12.50% en diciembre",
+                "link": "https://es.investing.com/news/economy-news/colombia-banrep-elevaria-tasa-25pb-a-1250-en-diciembre-3964755",
+                "date": "2026-12-14 18:48:09"
             },
             {
-                "title": "Trump dice que Putin participará en el G20 virtualmente y excluye a Zelenski",
-                "link": "https://es.investing.com/news/economy-news/trump-dice-que-putin-participara-en-el-g20-virtualmente-y-excluye-a-zelenski-3963442",
-                "date": "2026-12-13 03:51:11"
+                "title": "Barclays prevé que Banxico mantenga tasas en diciembre y recorte en marzo de 2027",
+                "link": "https://es.investing.com/news/economy-news/barclays-preve-que-banxico-mantenga-tasas-en-diciembre-y-recorte-en-marzo-de-2027-3964753",
+                "date": "2026-12-14 18:42:09"
             }
         ],
         "💶 Economía Europea (BCE)": [
+            {
+                "title": "ECB selects design for new euro banknotes",
+                "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+                "date": "Mon, 14 Dec 2026 17:40:00 +0100"
+            },
+            {
+                "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+                "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+                "date": "Mon, 14 Dec 2026 16:00:00 +0100"
+            },
             {
                 "title": "Frank Elderson: Interview with Milano Finanza",
                 "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
@@ -132,30 +142,20 @@
                 "title": "Philip R. Lane: Interview with Le Monde",
                 "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
                 "date": "Tue, 08 Dec 2026 08:30:00 +0100"
-            },
-            {
-                "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-                "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-                "date": "Fri, 04 Dec 2026 14:00:00 +0100"
-            },
-            {
-                "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-                "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-                "date": "Fri, 04 Dec 2026 09:15:00 +0100"
             }
         ],
         "📈 Mercados (Yahoo Finance)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-13"
+                "date": "2026-12-15"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-13"
+                "date": "2026-12-15"
             }
         ]
     }
