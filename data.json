@@ -2,6 +2,16 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
+                "title": "Cuba atraviesa el año más difícil de su historia reciente",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542303",
+                "date": "Tue, 15 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Homicidios en América Latina, Cuba, Colombia, Venezuela, Haití… Las noticias del martes",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542301",
+                "date": "Tue, 15 Dec 2026 12:00:00 +0000"
+            },
+            {
                 "title": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542300",
                 "date": "Tue, 15 Dec 2026 12:00:00 +0000"
@@ -15,70 +25,60 @@
                 "title": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542298",
                 "date": "Mon, 14 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "\"Imperfecta, sí. Pero imprescindible\": Guterres hace balance de una década al frente de la ONU",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542297",
-                "date": "Mon, 14 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Ucrania, agricultores, colonialismo… Las noticias del lunes",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542295",
-                "date": "Mon, 14 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Canadá y Brasil iniciarán negociaciones de acuerdo de libre comercio",
-                "link": "https://www.dw.com/es/canadá-y-brasil-iniciarán-negociaciones-de-acuerdo-de-libre-comercio/a-80235303?maca=spa-rss-sp-all-1122-rdf",
+                "title": "Lamine Yamal es el jugador más caro de la historia: ni Messi ni CR7",
+                "link": "https://www.dw.com/es/lamine-yamal-es-el-jugador-más-caro-de-la-historia-ni-messi-ni-cr7/a-80238821?maca=spa-rss-sp-all-1122-rdf",
                 "date": "2026-12-16"
             },
             {
-                "title": "Ataque ruso con misiles balísticos deja 7 muertos en Ucrania",
-                "link": "https://www.dw.com/es/ataque-ruso-con-misiles-balísticos-deja-7-muertos-en-ucrania/a-80234920?maca=spa-rss-sp-all-1122-rdf",
+                "title": "La FIFA reformará el Premio de la Paz que entregó a Donald Trump",
+                "link": "https://www.dw.com/es/la-fifa-reformará-el-premio-de-la-paz-que-entregó-a-donald-trump/a-80243970?maca=spa-rss-sp-all-1122-rdf",
                 "date": "2026-12-16"
             },
             {
-                "title": "Declaración final del G20 evita menciones a la guerra en Ucrania",
-                "link": "https://www.dw.com/es/declaración-final-del-g20-evita-menciones-a-la-guerra-en-ucrania/a-80234789?maca=spa-rss-sp-all-1122-rdf",
+                "title": "Mujeres en Alemania cobraron un 15 % menos que los hombres en 2026",
+                "link": "https://www.dw.com/es/mujeres-en-alemania-cobraron-un-15-menos-que-los-hombres-en-2026/a-80241189?maca=spa-rss-sp-all-1122-rdf",
                 "date": "2026-12-16"
             },
             {
-                "title": "EE. UU. y el reto de impedir que los chips de Nvidia lleguen a China",
-                "link": "https://www.dw.com/es/ee-uu-y-el-reto-de-impedir-que-los-chips-de-nvidia-lleguen-a-china/a-80234538?maca=spa-rss-sp-all-1122-rdf",
+                "title": "CPJ cuenta más de 340 periodistas presos en el mundo en 2026",
+                "link": "https://www.dw.com/es/cpj-cuenta-más-de-340-periodistas-presos-en-el-mundo-en-2026/a-80239633?maca=spa-rss-sp-all-1122-rdf",
                 "date": "2026-12-16"
             },
             {
-                "title": "Rusia y Ucrania concretan primera fase de intercambio de prisioneros",
-                "link": "https://www.dw.com/es/rusia-y-ucrania-concretan-primera-fase-de-intercambio-de-prisioneros/a-80234527?maca=spa-rss-sp-all-1122-rdf",
+                "title": "CEO de Nvidia admite más relaciones con mujeres extranjeras, según NYT",
+                "link": "https://www.dw.com/es/ceo-de-nvidia-admite-más-relaciones-con-mujeres-extranjeras-según-nyt/a-80238250?maca=spa-rss-sp-all-1122-rdf",
                 "date": "2026-12-16"
             }
         ],
         "🌎 América (El País)": [
             {
+                "title": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+                "link": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+                "date": "Wed, 16 Dec 2026 15:43:02 GMT"
+            },
+            {
+                "title": "Se agota el tiempo en la carrera por la ONU: el bloqueo de las potencias aumenta la posibilidad de un liderazgo interino",
+                "link": "https://elpais.com/internacional/2026-12-16/se-agota-el-tiempo-en-la-carrera-por-la-onu-el-bloqueo-de-las-potencias-aumenta-la-posibilidad-de-un-liderazgo-interino.html",
+                "date": "Wed, 16 Dec 2026 04:45:00 GMT"
+            },
+            {
                 "title": "Cuba indulta a 709 presos en medio de las presiones de Estados Unidos",
                 "link": "https://elpais.com/us/2026-12-16/cuba-indulta-a-709-presos-en-medio-de-las-presiones-de-estados-unidos.html",
-                "date": "Wed, 16 Dec 2026 01:00:00 GMT"
+                "date": "Wed, 16 Dec 2026 01:36:00 GMT"
             },
             {
-                "title": "El chavismo avanza en la liberación de todos los presos políticos con la mayor concesión desde el 3 de enero",
-                "link": "https://elpais.com/america/2026-12-15/el-chavismo-avanza-en-la-liberacion-de-todos-los-presos-politicos-con-la-mayor-concesion-desde-el-3-de-enero.html",
-                "date": "Tue, 15 Dec 2026 19:19:51 GMT"
+                "title": "Los indultos a militares en Venezuela avivan la reforma de su Fuerza Armada",
+                "link": "https://elpais.com/america/2026-12-16/los-indultos-a-militares-en-venezuela-avivan-la-reforma-de-su-fuerza-armada.html",
+                "date": "Wed, 16 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
-                "link": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
-                "date": "Tue, 15 Dec 2026 19:16:46 GMT"
-            },
-            {
-                "title": "El G-20 aprueba la “Declaración de Doral” sin el respaldo de Brasil y ninguna mención a Ucrania",
-                "link": "https://elpais.com/internacional/2026-12-15/el-g-20-aprueba-la-declaracion-de-doral-sin-el-respaldo-de-brasil-y-ninguna-mencion-a-ucrania.html",
-                "date": "Tue, 15 Dec 2026 22:17:18 GMT"
-            },
-            {
-                "title": "Trump y Xi se reúnen para discutir “salvaguardas” para controlar la IA",
-                "link": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html",
-                "date": "Wed, 16 Dec 2026 01:39:33 GMT"
+                "title": "La violenta incursión del narco chino en la siembra ilegal de marihuana en EE UU que ha desplazado a los carteles mexicanos",
+                "link": "https://elpais.com/us/2026-12-16/la-violenta-incursion-del-narco-chino-en-la-siembra-ilegal-de-marihuana-en-ee-uu-que-ha-desplazado-a-los-carteles-mexicanos.html",
+                "date": "Wed, 16 Dec 2026 09:30:00 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
@@ -91,6 +91,16 @@
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
+            {
+                "title": "Bowman (Fed) respalda la última subida de tipos, pero no se compromete con futuros recortes",
+                "link": "https://es.investing.com/news/economy-news/bowman-fed-respalda-la-ultima-subida-de-tipos-pero-no-se-compromete-con-futuros-recortes-3967792",
+                "date": "2026-12-16 15:09:20"
+            },
+            {
+                "title": "Los futuros suben por el rebote de la IA; el Bitcoin cae",
+                "link": "https://es.investing.com/news/economy-news/los-futuros-suben-por-el-rebote-de-la-ia-el-bitcoin-cae-3966947",
+                "date": "2026-12-16 09:08:29"
+            },
             {
                 "title": "Macklem (BoC) pide cautela ante los riesgos de la IA y la ciberseguridad",
                 "link": "https://es.investing.com/news/economy-news/macklem-boc-pide-cautela-ante-los-riesgos-de-la-ia-y-la-ciberseguridad-3966431",
@@ -105,16 +115,6 @@
                 "title": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
                 "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384",
                 "date": "2026-12-15 19:18:24"
-            },
-            {
-                "title": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
-                "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361",
-                "date": "2026-12-15 18:17:16"
-            },
-            {
-                "title": "Goldman explica cómo la ansiedad por la IA pesaría sobre el crecimiento de EE.UU.",
-                "link": "https://es.investing.com/news/economy-news/goldman-explica-como-la-ansiedad-por-la-ia-pesaria-sobre-el-crecimiento-de-eeuu-3965733",
-                "date": "2026-12-15 12:06:09"
             }
         ],
         "💶 Economía Europea (BCE)": [
