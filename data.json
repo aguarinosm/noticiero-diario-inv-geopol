@@ -2,6 +2,21 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
+                "title": "Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542307",
+                "date": "Wed, 16 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "De la inteligencia artificial a los conflictos mundiales: Guterres repasa una “década de extremos”",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542306",
+                "date": "Wed, 16 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Secretario General, economía de América Latina, Haití, IA… Las noticias del miércoles",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542304",
+                "date": "Wed, 16 Dec 2026 12:00:00 +0000"
+            },
+            {
                 "title": "Cuba atraviesa el año más difícil de su historia reciente",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542303",
                 "date": "Tue, 15 Dec 2026 12:00:00 +0000"
@@ -10,111 +25,96 @@
                 "title": "Homicidios en América Latina, Cuba, Colombia, Venezuela, Haití… Las noticias del martes",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542301",
                 "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542300",
-                "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "La ONU pide una gobernanza de la IA inclusiva en el foro global de internet en Nairobi",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542299",
-                "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542298",
-                "date": "Mon, 14 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Lamine Yamal es el jugador más caro de la historia: ni Messi ni CR7",
-                "link": "https://www.dw.com/es/lamine-yamal-es-el-jugador-más-caro-de-la-historia-ni-messi-ni-cr7/a-80238821?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-16"
+                "title": "UE registra sede de Vox en Madrid en investigación por presunto fraude",
+                "link": "https://www.dw.com/es/ue-registra-sede-de-vox-en-madrid-en-investigación-por-presunto-fraude/a-80247991?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-17"
             },
             {
-                "title": "La FIFA reformará el Premio de la Paz que entregó a Donald Trump",
-                "link": "https://www.dw.com/es/la-fifa-reformará-el-premio-de-la-paz-que-entregó-a-donald-trump/a-80243970?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-16"
+                "title": "Filipinas: Senado destituye e inhabilita a vicepresidenta Sara Duterte",
+                "link": "https://www.dw.com/es/filipinas-senado-destituye-e-inhabilita-a-vicepresidenta-sara-duterte/a-80248008?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-17"
             },
             {
-                "title": "Mujeres en Alemania cobraron un 15 % menos que los hombres en 2026",
-                "link": "https://www.dw.com/es/mujeres-en-alemania-cobraron-un-15-menos-que-los-hombres-en-2026/a-80241189?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-16"
+                "title": "Knéset deroga ley que ampliaba control político sobre medios en Israel",
+                "link": "https://www.dw.com/es/knéset-deroga-ley-que-ampliaba-control-político-sobre-medios-en-israel/a-80247448?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-17"
             },
             {
-                "title": "CPJ cuenta más de 340 periodistas presos en el mundo en 2026",
-                "link": "https://www.dw.com/es/cpj-cuenta-más-de-340-periodistas-presos-en-el-mundo-en-2026/a-80239633?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-16"
+                "title": "Al menos diez detenidos tras protesta \"racista\" en el norte de Israel",
+                "link": "https://www.dw.com/es/al-menos-diez-detenidos-tras-protesta-racista-en-el-norte-de-israel/a-80247450?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-17"
             },
             {
-                "title": "CEO de Nvidia admite más relaciones con mujeres extranjeras, según NYT",
-                "link": "https://www.dw.com/es/ceo-de-nvidia-admite-más-relaciones-con-mujeres-extranjeras-según-nyt/a-80238250?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-16"
+                "title": "Donald Trump veta ley de transparencia en el caso Jeffrey Epstein",
+                "link": "https://www.dw.com/es/donald-trump-veta-ley-de-transparencia-en-el-caso-jeffrey-epstein/a-80246791?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-17"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
-                "link": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
-                "date": "Wed, 16 Dec 2026 15:43:02 GMT"
+                "title": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
+                "link": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
+                "date": "Thu, 17 Dec 2026 11:01:29 GMT"
             },
             {
-                "title": "Se agota el tiempo en la carrera por la ONU: el bloqueo de las potencias aumenta la posibilidad de un liderazgo interino",
-                "link": "https://elpais.com/internacional/2026-12-16/se-agota-el-tiempo-en-la-carrera-por-la-onu-el-bloqueo-de-las-potencias-aumenta-la-posibilidad-de-un-liderazgo-interino.html",
-                "date": "Wed, 16 Dec 2026 04:45:00 GMT"
+                "title": "Nicolás Maduro y Cilia Flores defienden su “inmunidad como jefes de Estado” en la corte federal de Nueva York",
+                "link": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
+                "date": "Thu, 17 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Cuba indulta a 709 presos en medio de las presiones de Estados Unidos",
-                "link": "https://elpais.com/us/2026-12-16/cuba-indulta-a-709-presos-en-medio-de-las-presiones-de-estados-unidos.html",
-                "date": "Wed, 16 Dec 2026 01:36:00 GMT"
+                "title": "Un “club de violación” fue eliminado en una prisión federal de mujeres de Estados Unidos, pero el abuso siguió en otras prisiones",
+                "link": "https://elpais.com/us/2026-12-17/un-club-de-violacion-fue-eliminado-en-una-prision-federal-de-mujeres-de-estados-unidos-pero-el-abuso-siguio-en-otras-prisiones.html",
+                "date": "Thu, 17 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Los indultos a militares en Venezuela avivan la reforma de su Fuerza Armada",
-                "link": "https://elpais.com/america/2026-12-16/los-indultos-a-militares-en-venezuela-avivan-la-reforma-de-su-fuerza-armada.html",
-                "date": "Wed, 16 Dec 2026 09:30:00 GMT"
+                "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+                "link": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
+                "date": "Thu, 17 Dec 2026 11:32:34 GMT"
             },
             {
-                "title": "La violenta incursión del narco chino en la siembra ilegal de marihuana en EE UU que ha desplazado a los carteles mexicanos",
-                "link": "https://elpais.com/us/2026-12-16/la-violenta-incursion-del-narco-chino-en-la-siembra-ilegal-de-marihuana-en-ee-uu-que-ha-desplazado-a-los-carteles-mexicanos.html",
-                "date": "Wed, 16 Dec 2026 09:30:00 GMT"
+                "title": "El escándalo de Nvidia pone al secretario de Comercio de Trump contra las cuerdas en el Congreso",
+                "link": "https://elpais.com/us/2026-12-17/el-escandalo-de-nvidia-pone-al-secretario-de-comercio-de-trump-contra-las-cuerdas-en-el-congreso.html",
+                "date": "Thu, 17 Dec 2026 09:30:00 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-16"
+                "date": "2026-12-17"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "Bowman (Fed) respalda la última subida de tipos, pero no se compromete con futuros recortes",
-                "link": "https://es.investing.com/news/economy-news/bowman-fed-respalda-la-ultima-subida-de-tipos-pero-no-se-compromete-con-futuros-recortes-3967792",
-                "date": "2026-12-16 15:09:20"
+                "title": "El Banco de Inglaterra vota por estrecho margen mantener los tipos de interés inalterados",
+                "link": "https://es.investing.com/news/economy-news/el-banco-de-inglaterra-vota-por-estrecho-margen-mantener-los-tipos-de-interes-inalterados-3968695",
+                "date": "2026-12-17 12:05:45"
             },
             {
-                "title": "Los futuros suben por el rebote de la IA; el Bitcoin cae",
-                "link": "https://es.investing.com/news/economy-news/los-futuros-suben-por-el-rebote-de-la-ia-el-bitcoin-cae-3966947",
-                "date": "2026-12-16 09:08:29"
+                "title": "Goldman Sachs retrasa el recorte de tipos del RBA a agosto de 2027",
+                "link": "https://es.investing.com/news/economy-news/goldman-sachs-retrasa-el-recorte-de-tipos-del-rba-a-agosto-de-2027-93CH-3968492",
+                "date": "2026-12-17 09:54:13"
             },
             {
-                "title": "Macklem (BoC) pide cautela ante los riesgos de la IA y la ciberseguridad",
-                "link": "https://es.investing.com/news/economy-news/macklem-boc-pide-cautela-ante-los-riesgos-de-la-ia-y-la-ciberseguridad-3966431",
-                "date": "2026-12-15 21:00:09"
+                "title": "Optimismo por la IA, resultados de Micron y BCE: 5 claves en Wall Street",
+                "link": "https://es.investing.com/news/economy-news/el-optimismo-por-la-ia-impulsa-las-acciones-micron-presenta-resultados-3968456",
+                "date": "2026-12-17 09:09:40"
             },
             {
-                "title": "La inflación mensual de Argentina cae a su nivel más bajo desde Milei",
-                "link": "https://es.investing.com/news/economy-news/la-inflacion-mensual-de-argentina-cae-a-su-nivel-mas-bajo-desde-milei-3966388",
-                "date": "2026-12-15 19:24:00"
+                "title": "Trump veta el proyecto sobre los archivos de Epstein y desafía al Congreso",
+                "link": "https://es.investing.com/news/economy-news/trump-veta-el-proyecto-de-ley-sobre-los-archivos-de-epstein-y-desafia-al-congreso-3968334",
+                "date": "2026-12-17 05:57:57"
             },
             {
-                "title": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
-                "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384",
-                "date": "2026-12-15 19:18:24"
+                "title": "Vista previa del Banco de Japón en diciembre: subida de tipos de 25 pb",
+                "link": "https://es.investing.com/news/economy-news/vista-previa-del-banco-de-japon-en-diciembre-subida-de-tipos-de-25-pb-3968267",
+                "date": "2026-12-17 02:55:16"
             }
         ],
         "💶 Economía Europea (BCE)": [
@@ -148,14 +148,14 @@
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-16"
+                "date": "2026-12-17"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-16"
+                "date": "2026-12-17"
             }
         ]
     }
