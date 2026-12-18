@@ -2,6 +2,21 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
+                "title": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542311",
+                "date": "Thu, 17 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Golán sirio: la muerte de cuatro cascos azules reaviva las tensiones por la presencia militar israelí",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542310",
+                "date": "Thu, 17 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542308",
+                "date": "Thu, 17 Dec 2026 12:00:00 +0000"
+            },
+            {
                 "title": "Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542307",
                 "date": "Wed, 16 Dec 2026 12:00:00 +0000"
@@ -10,114 +25,114 @@
                 "title": "De la inteligencia artificial a los conflictos mundiales: Guterres repasa una “década de extremos”",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542306",
                 "date": "Wed, 16 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Secretario General, economía de América Latina, Haití, IA… Las noticias del miércoles",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542304",
-                "date": "Wed, 16 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Cuba atraviesa el año más difícil de su historia reciente",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542303",
-                "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Homicidios en América Latina, Cuba, Colombia, Venezuela, Haití… Las noticias del martes",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542301",
-                "date": "Tue, 15 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "UE registra sede de Vox en Madrid en investigación por presunto fraude",
-                "link": "https://www.dw.com/es/ue-registra-sede-de-vox-en-madrid-en-investigación-por-presunto-fraude/a-80247991?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-17"
+                "title": "Alemania: Bundesrat aprueba examinar una ilegalización de AfD",
+                "link": "https://www.dw.com/es/alemania-bundesrat-aprueba-examinar-una-ilegalización-de-afd/a-80261619?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-18"
             },
             {
-                "title": "Filipinas: Senado destituye e inhabilita a vicepresidenta Sara Duterte",
-                "link": "https://www.dw.com/es/filipinas-senado-destituye-e-inhabilita-a-vicepresidenta-sara-duterte/a-80248008?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-17"
+                "title": "Policía portuguesa identifica nueva droga inédita en el mundo",
+                "link": "https://www.dw.com/es/policía-portuguesa-identifica-nueva-droga-inédita-en-el-mundo/a-80261458?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-18"
             },
             {
-                "title": "Knéset deroga ley que ampliaba control político sobre medios en Israel",
-                "link": "https://www.dw.com/es/knéset-deroga-ley-que-ampliaba-control-político-sobre-medios-en-israel/a-80247448?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-17"
+                "title": "Rusia reporta nuevo ataque de Ucrania contra puente de Crimea",
+                "link": "https://www.dw.com/es/rusia-reporta-nuevo-ataque-de-ucrania-contra-puente-de-crimea/a-80261094?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-18"
             },
             {
-                "title": "Al menos diez detenidos tras protesta \"racista\" en el norte de Israel",
-                "link": "https://www.dw.com/es/al-menos-diez-detenidos-tras-protesta-racista-en-el-norte-de-israel/a-80247450?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-17"
+                "title": "Justin Timberlake: \"Fui víctima de abuso\" en una guardería de iglesia",
+                "link": "https://www.dw.com/es/justin-timberlake-fui-víctima-de-abuso-en-una-guardería-de-iglesia/a-80260666?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-18"
             },
             {
-                "title": "Donald Trump veta ley de transparencia en el caso Jeffrey Epstein",
-                "link": "https://www.dw.com/es/donald-trump-veta-ley-de-transparencia-en-el-caso-jeffrey-epstein/a-80246791?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-17"
+                "title": "Tres muertos en nuevo ataque de EE.UU. contra una lancha en el Caribe",
+                "link": "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-18"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
-                "link": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
-                "date": "Thu, 17 Dec 2026 11:01:29 GMT"
+                "title": "Documentos del FBI y el contenido de entrevistas clave: los secretos que todavía esconden los papeles de Epstein",
+                "link": "https://elpais.com/us/2026-12-18/documentos-del-fbi-y-el-contenido-de-entrevistas-clave-los-secretos-que-todavia-esconden-los-papeles-de-epstein.html",
+                "date": "Fri, 18 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Nicolás Maduro y Cilia Flores defienden su “inmunidad como jefes de Estado” en la corte federal de Nueva York",
-                "link": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
-                "date": "Thu, 17 Dec 2026 09:30:00 GMT"
+                "title": "¿Por qué la ONU no logra elegir a su nuevo secretario o secretaria general?",
+                "link": "https://elpais.com/internacional/2026-12-18/por-que-la-onu-no-logra-elegir-a-su-nuevo-secretario-o-secretaria-general.html",
+                "date": "Fri, 18 Dec 2026 04:30:01 GMT"
             },
             {
-                "title": "Un “club de violación” fue eliminado en una prisión federal de mujeres de Estados Unidos, pero el abuso siguió en otras prisiones",
-                "link": "https://elpais.com/us/2026-12-17/un-club-de-violacion-fue-eliminado-en-una-prision-federal-de-mujeres-de-estados-unidos-pero-el-abuso-siguio-en-otras-prisiones.html",
-                "date": "Thu, 17 Dec 2026 09:30:00 GMT"
+                "title": "Igber Marín Chaparro: “La Fuerza Armada de Venezuela está fracturada”",
+                "link": "https://elpais.com/america/2026-12-18/igber-marin-chaparro-la-fuerza-armada-de-venezuela-esta-fracturada.html",
+                "date": "Fri, 18 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-                "link": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
-                "date": "Thu, 17 Dec 2026 11:32:34 GMT"
+                "title": "El soldado de EE UU acusado de lucrarse con apuestas sobre la captura de Nicolás Maduro espera el veredicto del jurado",
+                "link": "https://elpais.com/us/2026-12-18/el-soldado-de-ee-uu-acusado-de-lucrarse-con-apuestas-sobre-la-captura-de-nicolas-maduro-espera-el-veredicto-del-jurado.html",
+                "date": "Fri, 18 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "El escándalo de Nvidia pone al secretario de Comercio de Trump contra las cuerdas en el Congreso",
-                "link": "https://elpais.com/us/2026-12-17/el-escandalo-de-nvidia-pone-al-secretario-de-comercio-de-trump-contra-las-cuerdas-en-el-congreso.html",
-                "date": "Thu, 17 Dec 2026 09:30:00 GMT"
+                "title": "Luigi Mangione se enfrenta a cadena perpetua por la muerte del CEO de UnitedHealthcare",
+                "link": "https://elpais.com/us/2026-12-18/luigi-mangione-se-enfrenta-a-cadena-perpetua-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+                "date": "Fri, 18 Dec 2026 09:30:00 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-17"
+                "date": "2026-12-18"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "El Banco de Inglaterra vota por estrecho margen mantener los tipos de interés inalterados",
-                "link": "https://es.investing.com/news/economy-news/el-banco-de-inglaterra-vota-por-estrecho-margen-mantener-los-tipos-de-interes-inalterados-3968695",
-                "date": "2026-12-17 12:05:45"
+                "title": "Por qué UBS sigue apostando por la libra tras la sorpresa del BoE",
+                "link": "https://es.investing.com/news/economy-news/por-que-ubs-sigue-apostando-por-la-libra-tras-la-sorpresa-del-boe-3969873",
+                "date": "2026-12-18 10:25:28"
             },
             {
-                "title": "Goldman Sachs retrasa el recorte de tipos del RBA a agosto de 2027",
-                "link": "https://es.investing.com/news/economy-news/goldman-sachs-retrasa-el-recorte-de-tipos-del-rba-a-agosto-de-2027-93CH-3968492",
-                "date": "2026-12-17 09:54:13"
+                "title": "Rendimientos de bonos de la eurozona camino de subir en la semana",
+                "link": "https://es.investing.com/news/economy-news/rendimientos-de-bonos-de-la-eurozona-camino-de-subir-en-la-semana-3969861",
+                "date": "2026-12-18 10:13:35"
             },
             {
-                "title": "Optimismo por la IA, resultados de Micron y BCE: 5 claves en Wall Street",
-                "link": "https://es.investing.com/news/economy-news/el-optimismo-por-la-ia-impulsa-las-acciones-micron-presenta-resultados-3968456",
-                "date": "2026-12-17 09:09:40"
+                "title": "Kocher: posible subida de tipos del BCE en 2027",
+                "link": "https://es.investing.com/news/economy-news/kocher-posible-subida-de-tipos-del-bce-en-2027-93CH-3969785",
+                "date": "2026-12-18 09:24:12"
             },
             {
-                "title": "Trump veta el proyecto sobre los archivos de Epstein y desafía al Congreso",
-                "link": "https://es.investing.com/news/economy-news/trump-veta-el-proyecto-de-ley-sobre-los-archivos-de-epstein-y-desafia-al-congreso-3968334",
-                "date": "2026-12-17 05:57:57"
+                "title": "Las previsiones de Micron decepcionan; el Banco de Japón sube los tipos",
+                "link": "https://es.investing.com/news/economy-news/las-previsiones-de-micron-decepcionan-el-banco-de-japon-sube-los-tipos-3969746",
+                "date": "2026-12-18 09:04:23"
             },
             {
-                "title": "Vista previa del Banco de Japón en diciembre: subida de tipos de 25 pb",
-                "link": "https://es.investing.com/news/economy-news/vista-previa-del-banco-de-japon-en-diciembre-subida-de-tipos-de-25-pb-3968267",
-                "date": "2026-12-17 02:55:16"
+                "title": "¿Ha terminado el BCE de subir tipos? Deutsche Bank ve más obstáculos para marzo",
+                "link": "https://es.investing.com/news/economy-news/ha-terminado-el-bce-de-subir-tipos-deutsche-bank-ve-mas-obstaculos-para-marzo-3969724",
+                "date": "2026-12-18 08:02:33"
             }
         ],
         "💶 Economía Europea (BCE)": [
+            {
+                "title": "ECB wage tracker at 2.7% in 2027",
+                "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+                "date": "Fri, 18 Dec 2026 10:00:00 +0100"
+            },
+            {
+                "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+                "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+                "date": "Thu, 17 Dec 2026 15:00:00 +0100"
+            },
+            {
+                "title": "Monetary policy decisions",
+                "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+                "date": "Thu, 17 Dec 2026 14:15:00 +0100"
+            },
             {
                 "title": "ECB selects design for new euro banknotes",
                 "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -127,35 +142,20 @@
                 "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
                 "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
                 "date": "Mon, 14 Dec 2026 16:00:00 +0100"
-            },
-            {
-                "title": "Frank Elderson: Interview with Milano Finanza",
-                "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-                "date": "Thu, 10 Dec 2026 08:00:00 +0100"
-            },
-            {
-                "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-                "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-                "date": "Wed, 09 Dec 2026 18:30:00 +0100"
-            },
-            {
-                "title": "Philip R. Lane: Interview with Le Monde",
-                "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-                "date": "Tue, 08 Dec 2026 08:30:00 +0100"
             }
         ],
         "📈 Mercados (Yahoo Finance)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-17"
+                "date": "2026-12-18"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-17"
+                "date": "2026-12-18"
             }
         ]
     }
