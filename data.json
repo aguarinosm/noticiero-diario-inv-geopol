@@ -2,6 +2,21 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
+                "title": "Muere un recién nacido por el frío extremo mientras las tormentas azotan los campamentos de desplazados en Gaza",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542315",
+                "date": "Fri, 18 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Líbano: la ONU organiza la retirada de los cascos azules sin definir qué habrá después",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542313",
+                "date": "Fri, 18 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Venezuela, Cuba, migrantes y refugiados, Afganistán, Guinea Ecuatorial… Las noticias del viernes",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542312",
+                "date": "Fri, 18 Dec 2026 12:00:00 +0000"
+            },
+            {
                 "title": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542311",
                 "date": "Thu, 17 Dec 2026 12:00:00 +0000"
@@ -10,114 +25,104 @@
                 "title": "Golán sirio: la muerte de cuatro cascos azules reaviva las tensiones por la presencia militar israelí",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542310",
                 "date": "Thu, 17 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542308",
-                "date": "Thu, 17 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542307",
-                "date": "Wed, 16 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "De la inteligencia artificial a los conflictos mundiales: Guterres repasa una “década de extremos”",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542306",
-                "date": "Wed, 16 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Alemania: Bundesrat aprueba examinar una ilegalización de AfD",
-                "link": "https://www.dw.com/es/alemania-bundesrat-aprueba-examinar-una-ilegalización-de-afd/a-80261619?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-18"
+                "title": "Trump espera reunirse con el líder norcoreano Kim Jong-un en 2027",
+                "link": "https://www.dw.com/es/trump-espera-reunirse-con-el-líder-norcoreano-kim-jong-un-en-2027/a-80265861?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-19"
             },
             {
-                "title": "Policía portuguesa identifica nueva droga inédita en el mundo",
-                "link": "https://www.dw.com/es/policía-portuguesa-identifica-nueva-droga-inédita-en-el-mundo/a-80261458?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-18"
+                "title": "Juez declara ilegal plan de Trump para retener migrantes en Guantánamo",
+                "link": "https://www.dw.com/es/juez-declara-ilegal-plan-de-trump-para-retener-migrantes-en-guantánamo/a-80265456?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-19"
             },
             {
-                "title": "Rusia reporta nuevo ataque de Ucrania contra puente de Crimea",
-                "link": "https://www.dw.com/es/rusia-reporta-nuevo-ataque-de-ucrania-contra-puente-de-crimea/a-80261094?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-18"
+                "title": "Francia abre investigación por ciberataque contra firma de inversiones",
+                "link": "https://www.dw.com/es/francia-abre-investigación-por-ciberataque-contra-firma-de-inversiones/a-80265404?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-19"
             },
             {
-                "title": "Justin Timberlake: \"Fui víctima de abuso\" en una guardería de iglesia",
-                "link": "https://www.dw.com/es/justin-timberlake-fui-víctima-de-abuso-en-una-guardería-de-iglesia/a-80260666?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-18"
+                "title": "Francia: Lecornu consigue aprobación de presupuesto para 2027",
+                "link": "https://www.dw.com/es/francia-lecornu-consigue-aprobación-de-presupuesto-para-2027/a-80265356?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-19"
             },
             {
-                "title": "Tres muertos en nuevo ataque de EE.UU. contra una lancha en el Caribe",
-                "link": "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-18"
+                "title": "¿Qué supone para Asia una tregua comercial entre Trump y Xi?",
+                "link": "https://www.dw.com/es/¿qué-supone-para-asia-una-tregua-comercial-entre-trump-y-xi/a-80265208?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-19"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "Documentos del FBI y el contenido de entrevistas clave: los secretos que todavía esconden los papeles de Epstein",
-                "link": "https://elpais.com/us/2026-12-18/documentos-del-fbi-y-el-contenido-de-entrevistas-clave-los-secretos-que-todavia-esconden-los-papeles-de-epstein.html",
-                "date": "Fri, 18 Dec 2026 09:30:00 GMT"
+                "title": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump",
+                "link": "https://elpais.com/america/2026-12-19/mexico-brasil-y-canada-un-nuevo-eje-progresista-frente-a-donald-trump.html",
+                "date": "Sat, 19 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "¿Por qué la ONU no logra elegir a su nuevo secretario o secretaria general?",
-                "link": "https://elpais.com/internacional/2026-12-18/por-que-la-onu-no-logra-elegir-a-su-nuevo-secretario-o-secretaria-general.html",
-                "date": "Fri, 18 Dec 2026 04:30:01 GMT"
+                "title": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+                "link": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+                "date": "Sat, 19 Dec 2026 04:30:00 GMT"
             },
             {
-                "title": "Igber Marín Chaparro: “La Fuerza Armada de Venezuela está fracturada”",
-                "link": "https://elpais.com/america/2026-12-18/igber-marin-chaparro-la-fuerza-armada-de-venezuela-esta-fracturada.html",
-                "date": "Fri, 18 Dec 2026 09:30:00 GMT"
+                "title": "Argentina, 2001: la caída de un Gobierno en la lente de cuatro fotorreporteros",
+                "link": "https://elpais.com/argentina/2026-12-19/argentina-2001-la-caida-de-un-gobierno-en-la-lente-de-cuatro-fotorreporteros.html",
+                "date": "Sat, 19 Dec 2026 04:30:01 GMT"
             },
             {
-                "title": "El soldado de EE UU acusado de lucrarse con apuestas sobre la captura de Nicolás Maduro espera el veredicto del jurado",
-                "link": "https://elpais.com/us/2026-12-18/el-soldado-de-ee-uu-acusado-de-lucrarse-con-apuestas-sobre-la-captura-de-nicolas-maduro-espera-el-veredicto-del-jurado.html",
-                "date": "Fri, 18 Dec 2026 09:30:00 GMT"
+                "title": "“No vamos a perder ninguna pelea”: en la mente del agente de la Patrulla Fronteriza que disparó a una mujer de Chicago",
+                "link": "https://elpais.com/us/migracion/2026-12-19/no-vamos-a-perder-ninguna-pelea-en-la-mente-del-agente-de-la-patrulla-fronteriza-que-disparo-a-una-mujer-de-chicago.html",
+                "date": "Sat, 19 Dec 2026 10:05:00 GMT"
             },
             {
-                "title": "Luigi Mangione se enfrenta a cadena perpetua por la muerte del CEO de UnitedHealthcare",
-                "link": "https://elpais.com/us/2026-12-18/luigi-mangione-se-enfrenta-a-cadena-perpetua-por-la-muerte-del-ceo-de-unitedhealthcare.html",
-                "date": "Fri, 18 Dec 2026 09:30:00 GMT"
+                "title": "Janeese Lewis George, la nueva alcaldesa que gira a Washington más a la izquierda",
+                "link": "https://elpais.com/us/2026-12-19/janeese-lewis-george-la-nueva-alcaldesa-que-gira-a-washington-mas-a-la-izquierda.html",
+                "date": "Sat, 19 Dec 2026 09:30:00 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-18"
+                "date": "2026-12-19"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "Por qué UBS sigue apostando por la libra tras la sorpresa del BoE",
-                "link": "https://es.investing.com/news/economy-news/por-que-ubs-sigue-apostando-por-la-libra-tras-la-sorpresa-del-boe-3969873",
-                "date": "2026-12-18 10:25:28"
+                "title": "Taiwán investigará empresas incluidas en lista negra de EE.UU. por presunto contrabando de chips de IA",
+                "link": "https://es.investing.com/news/economy-news/taiwan-investigara-a-empresas-incluidas-en-lista-negra-de-eeuu-por-presunto-contrabando-de-chips-de-ia-3970745",
+                "date": "2026-12-19 10:59:33"
             },
             {
-                "title": "Rendimientos de bonos de la eurozona camino de subir en la semana",
-                "link": "https://es.investing.com/news/economy-news/rendimientos-de-bonos-de-la-eurozona-camino-de-subir-en-la-semana-3969861",
-                "date": "2026-12-18 10:13:35"
+                "title": "China extiende aranceles antidumping sobre caucho sintético de EE.UU., UE y Corea del Sur",
+                "link": "https://es.investing.com/news/economy-news/china-extiende-aranceles-antidumping-sobre-caucho-sintetico-de-eeuu-ue-y-corea-del-sur-3970734",
+                "date": "2026-12-19 09:49:13"
             },
             {
-                "title": "Kocher: posible subida de tipos del BCE en 2027",
-                "link": "https://es.investing.com/news/economy-news/kocher-posible-subida-de-tipos-del-bce-en-2027-93CH-3969785",
-                "date": "2026-12-18 09:24:12"
+                "title": "La FAA estudia permitir que la IA dirija aeronaves con intervención humana limitada",
+                "link": "https://es.investing.com/news/economy-news/la-faa-estudia-permitir-que-la-ia-dirija-aeronaves-con-intervencion-humana-limitada-3970730",
+                "date": "2026-12-19 08:57:14"
             },
             {
-                "title": "Las previsiones de Micron decepcionan; el Banco de Japón sube los tipos",
-                "link": "https://es.investing.com/news/economy-news/las-previsiones-de-micron-decepcionan-el-banco-de-japon-sube-los-tipos-3969746",
-                "date": "2026-12-18 09:04:23"
+                "title": "La guerra con Irán amenaza la recuperación del Golfo mientras EE.UU. endurece las sanciones petroleras",
+                "link": "https://es.investing.com/news/economy-news/la-guerra-con-iran-amenaza-la-recuperacion-del-golfo-mientras-eeuu-endurece-las-sanciones-petroleras-3970708",
+                "date": "2026-12-19 06:36:51"
             },
             {
-                "title": "¿Ha terminado el BCE de subir tipos? Deutsche Bank ve más obstáculos para marzo",
-                "link": "https://es.investing.com/news/economy-news/ha-terminado-el-bce-de-subir-tipos-deutsche-bank-ve-mas-obstaculos-para-marzo-3969724",
-                "date": "2026-12-18 08:02:33"
+                "title": "La Administración Trump avanza casi 7.000 millones en ventas de armas a Israel",
+                "link": "https://es.investing.com/news/economy-news/la-administracion-trump-avanza-casi-7000-millones-en-ventas-de-armas-a-israel-3970675",
+                "date": "2026-12-19 03:41:56"
             }
         ],
         "💶 Economía Europea (BCE)": [
+            {
+                "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+                "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+                "date": "Fri, 18 Dec 2026 15:00:00 +0100"
+            },
             {
                 "title": "ECB wage tracker at 2.7% in 2027",
                 "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
@@ -137,25 +142,20 @@
                 "title": "ECB selects design for new euro banknotes",
                 "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
                 "date": "Mon, 14 Dec 2026 17:40:00 +0100"
-            },
-            {
-                "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-                "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-                "date": "Mon, 14 Dec 2026 16:00:00 +0100"
             }
         ],
         "📈 Mercados (Yahoo Finance)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-18"
+                "date": "2026-12-19"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-18"
+                "date": "2026-12-19"
             }
         ]
     }
