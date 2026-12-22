@@ -2,99 +2,119 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
-                "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
-                "link": "#",
-                "date": "2026-12-21"
+                "title": "RD Congo: el director de la OMS pide paz para poder hacer frente al ébola",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542321",
+                "date": "Mon, 21 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "La ONU advierte de una hambruna inminente en tres zonas de Sudán del Sur",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542320",
+                "date": "Mon, 21 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Mucho más que un juego: el baloncesto ayuda a los jóvenes a protegerse del extremismo",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542319",
+                "date": "Mon, 21 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "El Foro de Gobernanza de Internet concluye con un llamamiento a una IA responsable",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542318",
+                "date": "Fri, 18 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Antes de dejar su cargo, Guterres reclama continuidad para la reforma de la ONU",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542317",
+                "date": "Fri, 18 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "¿Sabotaje ruso? Investigadores de la UE tratan de esclarecer explosión",
-                "link": "https://www.dw.com/es/¿sabotaje-ruso-investigadores-de-la-ue-tratan-de-esclarecer-explosión/a-80271172?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-21"
+                "title": "Alemania frustra un ataque contra una empresa de drones para Ucrania",
+                "link": "https://www.dw.com/es/alemania-frustra-un-ataque-contra-una-empresa-de-drones-para-ucrania/a-80277777?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-22"
             },
             {
-                "title": "Alemania registra aumento de suicidios, sobre todo entre las mujeres",
-                "link": "https://www.dw.com/es/alemania-registra-aumento-de-suicidios-sobre-todo-entre-las-mujeres/a-80271035?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-21"
+                "title": "Guatemala: las nuevas amenazas tras 30 años de paz y democracia",
+                "link": "https://www.dw.com/es/guatemala-las-nuevas-amenazas-tras-30-años-de-paz-y-democracia/a-80268542?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-22"
             },
             {
-                "title": "Rusia restablece el tráfico ferroviario por el puente de Crimea",
-                "link": "https://www.dw.com/es/rusia-restablece-el-tráfico-ferroviario-por-el-puente-de-crimea/a-80270000?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-21"
+                "title": "EE. UU. endurece los controles sobre la exportación de chips a China",
+                "link": "https://www.dw.com/es/ee-uu-endurece-los-controles-sobre-la-exportación-de-chips-a-china/a-80275046?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-22"
             },
             {
-                "title": "Muere a los 92 Frankie Valli, la legendaria voz de The Four Seasons",
-                "link": "https://www.dw.com/es/muere-a-los-92-frankie-valli-la-legendaria-voz-de-the-four-seasons/a-80269478?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-21"
+                "title": "Excepcional hallazgo donde Aristóteles enseñó a Alejandro Magno",
+                "link": "https://www.dw.com/es/excepcional-hallazgo-donde-aristóteles-enseñó-a-alejandro-magno/a-80274929?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-22"
             },
             {
-                "title": "Adolescente salta a campo de fútbol en Irán y se convierte en símbolo",
-                "link": "https://www.dw.com/es/adolescente-salta-a-campo-de-fútbol-en-irán-y-se-convierte-en-símbolo/a-80268966?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-21"
+                "title": "Millones de niños estadounidenses recibirán dos acciones de SpaceX",
+                "link": "https://www.dw.com/es/millones-de-niños-estadounidenses-recibirán-dos-acciones-de-spacex/a-80273723?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-22"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "Los negocios oscuros de Jared Kushner, el yerno de Trump: de los fondos del Golfo a la industria de defensa",
-                "link": "https://elpais.com/us/2026-12-21/los-negocios-oscuros-de-jared-kushner-de-los-fondos-del-golfo-a-la-industria-de-defensa.html",
-                "date": "Mon, 21 Dec 2026 09:30:00 GMT"
+                "title": "El Gobierno de Trump presume la caída de la inmigración en EE UU pese a sus consecuencias económicas",
+                "link": "https://elpais.com/us/migracion/2026-12-22/el-gobierno-de-trump-presume-la-caida-de-la-inmigracion-en-ee-uu-pese-a-sus-consecuencias-economicas.html",
+                "date": "Tue, 22 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
-                "link": "https://elpais.com/chile/2026-12-21/kast-desilusiona-hasta-a-la-derecha-chilena-con-una-crisis-de-desempleo-que-golpea-su-popularidad.html",
-                "date": "Mon, 21 Dec 2026 09:30:00 GMT"
+                "title": "Estados Unidos y Colombia dan versiones distintas sobre los supervivientes de un ataque a una supuesta narcolancha",
+                "link": "https://elpais.com/us/2026-12-22/estados-unidos-y-colombia-dan-versiones-distintas-sobre-los-supervivientes-de-un-ataque-a-una-supuesta-narcolancha.html",
+                "date": "Tue, 22 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "La fotografía de Allende que dio la vuelta al mundo y una autoría que sigue sin resolverse",
-                "link": "https://elpais.com/chile/2026-12-21/la-fotografia-de-allende-que-dio-la-vuelta-al-mundo-y-una-autoria-que-sigue-sin-resolverse.html",
-                "date": "Mon, 21 Dec 2026 04:30:01 GMT"
+                "title": "Un argentino sin techo es reclutado para la guerra de Rusia: “Se llevaron a mi hijo con engaños”",
+                "link": "https://elpais.com/argentina/2026-12-22/un-argentino-sin-techo-es-reclutado-para-la-guerra-de-rusia-se-llevaron-a-mi-hijo-con-enganos.html",
+                "date": "Tue, 22 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Elías Pino Iturrieta, historiador: “María Corina Machado debe entender que la República no tiene profetas”",
-                "link": "https://elpais.com/america/2026-12-21/elias-pino-iturrieta-historiador-maria-corina-machado-debe-entender-que-la-republica-no-tiene-profetas.html",
-                "date": "Mon, 21 Dec 2026 09:30:00 GMT"
+                "title": "Unos árboles hechos de hamacas y otros intentos de “tropicalizar” la Navidad en Brasil",
+                "link": "https://elpais.com/america/2026-12-22/unos-arboles-hechos-de-hamacas-y-otros-intentos-de-tropicalizar-la-navidad-en-brasil.html",
+                "date": "Tue, 22 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Los indígenas brasileños herederos del cacique Raoni, frustrados con Lula",
-                "link": "https://elpais.com/america/2026-12-21/los-indigenas-brasilenos-herederos-del-cacique-raoni-frustrados-con-lula.html",
-                "date": "Mon, 21 Dec 2026 09:30:00 GMT"
+                "title": "La basura de las Navidades bogotanas se acumula en el relleno de Doña Juana: “Estas ya no son montañas de Dios”",
+                "link": "https://elpais.com/america-futura/2026-12-22/la-basura-de-las-navidades-bogotanas-se-acumula-en-el-relleno-de-dona-juana-estas-ya-no-son-montanas-de-dios.html",
+                "date": "Tue, 22 Dec 2026 09:30:00 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-21"
+                "date": "2026-12-22"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "¿Qué significan los nuevos aranceles para las perspectivas de inflación del próximo año?",
-                "link": "https://es.investing.com/news/economy-news/que-significan-los-nuevos-aranceles-para-las-perspectivas-de-inflacion-del-proximo-ano-3971487",
-                "date": "2026-12-21 12:26:38"
+                "title": "El Banco de Inglaterra informa que Persia International Bank busca administración",
+                "link": "https://es.investing.com/news/economy-news/el-banco-de-inglaterra-informa-que-persia-international-bank-busca-administracion-3972527",
+                "date": "2026-12-22 12:20:13"
             },
             {
-                "title": "Los rendimientos de los bonos de la eurozona suben ante las apuestas de subidas de tipos del BCE y el mayor interés por el riesgo",
-                "link": "https://es.investing.com/news/economy-news/rendimientos-de-bonos-de-la-eurozona-suben-ante-apuestas-de-subida-de-tipos-del-bce-y-mayor-interes-por-el-riesgo-3971360",
-                "date": "2026-12-21 11:38:23"
+                "title": "Capital Economics señala los principales riesgos económicos para 2027",
+                "link": "https://es.investing.com/news/economy-news/capital-economics-senala-los-principales-riesgos-economicos-para-2027-3972489",
+                "date": "2026-12-22 12:02:59"
             },
             {
-                "title": "El Banco de Portugal eleva su previsión de crecimiento para 2026 al 2,4%",
-                "link": "https://es.investing.com/news/economy-news/el-banco-de-portugal-eleva-su-prevision-de-crecimiento-para-2026-al-24-93CH-3971261",
-                "date": "2026-12-21 11:04:21"
+                "title": "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
+                "link": "https://es.investing.com/news/economy-news/los-rendimientos-de-los-bonos-de-la-eurozona-suben-ante-las-expectativas-de-subidas-de-tipos-del-bce-3972471",
+                "date": "2026-12-22 11:47:13"
             },
             {
-                "title": "La UE aprueba 3.000 millones de euros en ayudas estatales para La Poste",
-                "link": "https://es.investing.com/news/economy-news/la-ue-aprueba-3000-millones-de-euros-en-ayudas-estatales-para-la-poste-93CH-3971244",
-                "date": "2026-12-21 10:53:51"
+                "title": "Las actas del Riksbank apuntan a una subida de tipos en 2027",
+                "link": "https://es.investing.com/news/economy-news/las-actas-del-riksbank-apuntan-a-una-subida-de-tipos-en-2027-3972307",
+                "date": "2026-12-22 09:16:01"
             },
             {
-                "title": "La policía serbia detiene al ex primer ministro Vucevic por corrupción",
-                "link": "https://es.investing.com/news/economy-news/la-policia-serbia-detiene-al-ex-primer-ministro-vucevic-por-corrupcion-93CH-3971238",
-                "date": "2026-12-21 10:46:53"
+                "title": "Los futuros del Nasdaq caen; el Congreso aprueba nuevas restricciones a la exportación de chips",
+                "link": "https://es.investing.com/news/economy-news/futuros-del-nasdaq-caen-el-congreso-aprueba-nuevas-restricciones-a-exportacion-de-chips-3972292",
+                "date": "2026-12-22 09:03:29"
             }
         ],
         "💶 Economía Europea (BCE)": [
@@ -128,14 +148,14 @@
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-21"
+                "date": "2026-12-22"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-21"
+                "date": "2026-12-22"
             }
         ]
     }
