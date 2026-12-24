@@ -2,7 +2,22 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
-                "title": "Catherine Pollard: una carrera entre bastidores en las Naciones Unidas",
+                "title": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542331",
+                "date": "Wed, 23 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Guterres pide convertir la tregua de Navidad en un alto el fuego en Ucrania",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542330",
+                "date": "Wed, 23 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Kenya supera el brote de ébola, mientras los combates en RD Congo comprometen la respuesta",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542329",
+                "date": "Wed, 23 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Catherine Pollard: una trayectoria de casi cuatro décadas en las Naciones Unidas",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542328",
                 "date": "Tue, 22 Dec 2026 12:00:00 +0000"
             },
@@ -10,114 +25,104 @@
                 "title": "Ucrania: cientos de miles de niños se ven obligados a vivir su infancia bajo tierra",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542327",
                 "date": "Tue, 22 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Los seguros climáticos ayudan a proteger a miles de familias ante la amenaza de El Niño en América Latina",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542326",
-                "date": "Tue, 22 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "La ONU pide 4600 millones de dólares para atender las necesidades humanitarias en Gaza y Cisjordania",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542325",
-                "date": "Tue, 22 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "El Consejo de Seguridad recomienda a Catherine Pollard como Secretaria General interina de la ONU",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542316",
-                "date": "Mon, 21 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "El expresidente alemán Joachim Gauck cuestiona el liderazgo de Merz",
-                "link": "https://www.dw.com/es/el-expresidente-alemán-joachim-gauck-cuestiona-el-liderazgo-de-merz/a-80286629?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-23"
+                "title": "Ucrania y Rusia se acusan mutuamente de violar la tregua",
+                "link": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-24"
             },
             {
-                "title": "Hezbolá desafía al Gobierno libanés y bloquea las calles de Beirut",
-                "link": "https://www.dw.com/es/hezbolá-desafía-al-gobierno-libanés-y-bloquea-las-calles-de-beirut/a-80286121?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-23"
+                "title": "Zelenski propone extender hasta el 7 de enero la tregua de 48 horas",
+                "link": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-24"
             },
             {
-                "title": "Alemania acelera la llegada de los taxis sin conductor a sus ciudades",
-                "link": "https://www.dw.com/es/alemania-acelera-la-llegada-de-los-taxis-sin-conductor-a-sus-ciudades/a-80285552?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-23"
+                "title": "El paramédico alemán que dejó todo para salvar niños en Ucrania",
+                "link": "https://www.dw.com/es/el-paramédico-alemán-que-dejó-todo-para-salvar-niños-en-ucrania/a-80289920?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-24"
             },
             {
-                "title": "Afganistán denuncia muerte de ocho personas en ataques de Pakistán",
-                "link": "https://www.dw.com/es/afganistán-denuncia-muerte-de-ocho-personas-en-ataques-de-pakistán/a-80283044?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-23"
+                "title": "Ataque suicida en funeral deja al menos 27 muertos en Pakistán",
+                "link": "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-27-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-24"
             },
             {
-                "title": "Demócratas convocan a Hegseth para responder sobre guerra contra Irán",
-                "link": "https://www.dw.com/es/demócratas-convocan-a-hegseth-para-responder-sobre-guerra-contra-irán/a-80282973?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-23"
+                "title": "Estados Unidos revoca o deniega visas a 20 políticos en Guatemala",
+                "link": "https://www.dw.com/es/estados-unidos-revoca-o-deniega-visas-a-20-políticos-en-guatemala/a-80290443?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-24"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial",
-                "link": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html",
-                "date": "Wed, 23 Dec 2026 04:30:01 GMT"
+                "title": "De la Espriella se mira en el espejo de la baja popularidad de la nueva derecha en Sudamérica",
+                "link": "https://elpais.com/america-colombia/2026-12-24/de-la-espriella-se-mira-en-el-espejo-de-la-baja-popularidad-de-la-nueva-derecha-en-sudamerica.html",
+                "date": "Thu, 24 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Golpe a Trump, daño a la UE",
-                "link": "https://elpais.com/opinion/2026-12-23/golpe-a-trump-dano-a-la-ue.html",
-                "date": "Wed, 23 Dec 2026 04:30:01 GMT"
+                "title": "Milei entra en modo reelección: “Si no hay fraude les ganamos”",
+                "link": "https://elpais.com/argentina/2026-12-24/milei-entra-en-modo-reeleccion-si-no-hay-fraude-les-ganamos.html",
+                "date": "Thu, 24 Dec 2026 02:35:09 GMT"
             },
             {
-                "title": "Estados Unidos intensifica los ataques contra las narcolanchas mientras arrecian las voces que piden una investigación",
-                "link": "https://elpais.com/us/2026-12-23/estados-unidos-intensifica-los-ataques-contra-las-narcolanchas-mientras-arrecian-las-voces-que-piden-una-investigacion.html",
-                "date": "Wed, 23 Dec 2026 09:30:00 GMT"
+                "title": "El mayor desastre ambiental de Chile en el río que atraviesa Santiago desata la alarma por el consumo de agua y hortalizas",
+                "link": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html",
+                "date": "Thu, 24 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Milei admite que los argentinos pasaron “18 meses difíciles” y asegura: “2027 debería ser un año de crecimiento”",
-                "link": "https://elpais.com/argentina/2026-12-23/milei-admite-que-los-argentinos-pasaron-18-meses-dificiles-y-asegura-2027-deberia-ser-un-ano-de-crecimiento.html",
-                "date": "Wed, 23 Dec 2026 02:22:45 GMT"
+                "title": "Sergio-Jesús Rodríguez: “Tanto la jueza como los jóvenes que me detuvieron estaban desconcertados”",
+                "link": "https://elpais.com/mexico/2026-12-24/sergio-jesus-rodriguez-tanto-la-jueza-como-los-jovenes-que-me-detuvieron-estaban-desconcertados.html",
+                "date": "Thu, 24 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Estados Unidos realiza ejercicios militares cerca de Guantánamo y planea el envío de más personal a la base",
-                "link": "https://elpais.com/us/2026-12-22/estados-unidos-realiza-ejercicios-militares-cerca-de-guantanamo-y-planea-el-envio-de-mas-personal-a-la-base.html",
-                "date": "Tue, 22 Dec 2026 17:10:55 GMT"
+                "title": "‘Quiz’ de Navidad: ¿reconoces estas películas de la temporada?",
+                "link": "https://elpais.com/us/2026-12-24/quiz-de-navidad-reconoces-estas-peliculas-de-la-temporada.html",
+                "date": "Thu, 24 Dec 2026 09:30:00 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-23"
+                "date": "2026-12-24"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "¿Cuánto contribuye la IA a la inflación en EE.UU.? Goldman Sachs responde",
-                "link": "https://es.investing.com/news/economy-news/cuanto-contribuye-la-ia-a-la-inflacion-en-eeuu-goldman-sachs-responde-3973568",
-                "date": "2026-12-23 12:11:32"
+                "title": "El BCE probablemente pausará las subidas de tipos en su próxima reunión",
+                "link": "https://es.investing.com/news/economy-news/el-bce-probablemente-pausara-las-subidas-de-tipos-en-su-proxima-reunion-3974224",
+                "date": "2026-12-24 10:37:21"
             },
             {
-                "title": "Los rendimientos de los bonos europeos y estadounidenses suben antes de los datos de inflación",
-                "link": "https://es.investing.com/news/economy-news/los-rendimientos-de-los-bonos-europeos-y-estadounidenses-suben-antes-de-los-datos-de-inflacion-3973490",
-                "date": "2026-12-23 11:30:49"
+                "title": "La inflación en EE.UU. se mantiene elevada y se prorroga la tregua comercial Washington-Pekín",
+                "link": "https://es.investing.com/news/economy-news/la-inflacion-en-eeuu-se-mantiene-elevada-y-se-prorroga-la-tregua-comercial-washingtonpekin-3974205",
+                "date": "2026-12-24 09:02:51"
             },
             {
-                "title": "Trump dice que la ley de chips probablemente causará una guerra comercial",
-                "link": "https://es.investing.com/news/economy-news/trump-dice-que-la-ley-de-chips-probablemente-causara-una-guerra-comercial-3973427",
-                "date": "2026-12-23 10:42:00"
+                "title": "Japón planea más que duplicar la emisión de bonos minoristas en 2027",
+                "link": "https://es.investing.com/news/economy-news/japon-planea-mas-que-duplicar-la-emision-de-bonos-minoristas-en-2027-3974121",
+                "date": "2026-12-24 01:26:57"
             },
             {
-                "title": "Trump sobre los controles de exportación de chips; datos del PCE en camino",
-                "link": "https://es.investing.com/news/economy-news/trump-sobre-los-controles-de-exportacion-de-chips-se-esperan-datos-del-pce-3973403",
-                "date": "2026-12-23 08:58:23"
+                "title": "El Departamento de Energía de EE.UU. propone reglas para restringir equipos extranjeros en la red eléctrica",
+                "link": "https://es.investing.com/news/economy-news/el-departamento-de-energia-de-eeuu-propone-reglas-para-restringir-equipos-extranjeros-en-la-red-electrica-3974015",
+                "date": "2026-12-23 22:19:30"
             },
             {
-                "title": "China estudia prohibir exportaciones de tierras raras en represalia por ley de chips de EE.UU.",
-                "link": "https://es.investing.com/news/economy-news/china-estudia-prohibir-exportaciones-de-tierras-raras-en-represalia-por-ley-de-chips-de-eeuu-3973399",
-                "date": "2026-12-23 08:55:12"
+                "title": "EE.UU. y China acuerdan extender la tregua comercial seis meses más",
+                "link": "https://es.investing.com/news/economy-news/eeuu-y-china-acuerdan-extender-la-tregua-comercial-seis-meses-3973951",
+                "date": "2026-12-23 21:19:55"
             }
         ],
         "💶 Economía Europea (BCE)": [
+            {
+                "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+                "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+                "date": "Thu, 24 Dec 2026 08:00:00 +0100"
+            },
             {
                 "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
                 "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -137,25 +142,20 @@
                 "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
                 "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
                 "date": "Fri, 18 Dec 2026 15:00:00 +0100"
-            },
-            {
-                "title": "ECB wage tracker at 2.7% in 2027",
-                "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-                "date": "Fri, 18 Dec 2026 10:00:00 +0100"
             }
         ],
         "📈 Mercados (Yahoo Finance)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-23"
+                "date": "2026-12-24"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-23"
+                "date": "2026-12-24"
             }
         ]
     }
