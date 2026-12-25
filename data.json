@@ -2,6 +2,16 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
+                "title": "Sudán lanza una amplia campaña de vacunación contra la polio en plena guerra",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542333",
+                "date": "Thu, 24 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Ante el auge de la ciberdelincuencia, la ONU insta a los Estados a ratificar su tratado",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542332",
+                "date": "Thu, 24 Dec 2026 12:00:00 +0000"
+            },
+            {
                 "title": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542331",
                 "date": "Wed, 23 Dec 2026 12:00:00 +0000"
@@ -15,82 +25,87 @@
                 "title": "Kenya supera el brote de ébola, mientras los combates en RD Congo comprometen la respuesta",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542329",
                 "date": "Wed, 23 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Catherine Pollard: una trayectoria de casi cuatro décadas en las Naciones Unidas",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542328",
-                "date": "Tue, 22 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Ucrania: cientos de miles de niños se ven obligados a vivir su infancia bajo tierra",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542327",
-                "date": "Tue, 22 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Ucrania y Rusia se acusan mutuamente de violar la tregua",
-                "link": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-24"
+                "title": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
+                "link": "https://www.dw.com/es/japón-gobierno-aprueba-presupuesto-récord-para-el-año-fiscal-2027/a-80295452?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-25"
             },
             {
-                "title": "Zelenski propone extender hasta el 7 de enero la tregua de 48 horas",
-                "link": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-24"
+                "title": "Rusia reabre el puente de Crimea bajo un “esquema temporal”",
+                "link": "https://www.dw.com/es/rusia-reabre-el-puente-de-crimea-bajo-un-esquema-temporal/a-80295015?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-25"
             },
             {
-                "title": "El paramédico alemán que dejó todo para salvar niños en Ucrania",
-                "link": "https://www.dw.com/es/el-paramédico-alemán-que-dejó-todo-para-salvar-niños-en-ucrania/a-80289920?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-24"
+                "title": "China llama a Estados Unidos a dejar de amenazar a Cuba",
+                "link": "https://www.dw.com/es/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/a-80294491?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-25"
             },
             {
-                "title": "Ataque suicida en funeral deja al menos 27 muertos en Pakistán",
-                "link": "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-27-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-24"
+                "title": "Trump descarta vetar proyecto que restringe las exportaciones de chips",
+                "link": "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-25"
             },
             {
-                "title": "Estados Unidos revoca o deniega visas a 20 políticos en Guatemala",
-                "link": "https://www.dw.com/es/estados-unidos-revoca-o-deniega-visas-a-20-políticos-en-guatemala/a-80290443?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-24"
+                "title": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
+                "link": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navideña-se-mantiene-pese-a-incidentes/a-80293706?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-25"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "De la Espriella se mira en el espejo de la baja popularidad de la nueva derecha en Sudamérica",
-                "link": "https://elpais.com/america-colombia/2026-12-24/de-la-espriella-se-mira-en-el-espejo-de-la-baja-popularidad-de-la-nueva-derecha-en-sudamerica.html",
-                "date": "Thu, 24 Dec 2026 09:30:00 GMT"
+                "title": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
+                "link": "https://elpais.com/argentina/2026-12-25/javier-milei-busca-suavizar-su-discurso-tras-su-ano-mas-complicado-y-con-la-mirada-puesta-en-la-campana-de-2027.html",
+                "date": "Fri, 25 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Milei entra en modo reelección: “Si no hay fraude les ganamos”",
-                "link": "https://elpais.com/argentina/2026-12-24/milei-entra-en-modo-reeleccion-si-no-hay-fraude-les-ganamos.html",
-                "date": "Thu, 24 Dec 2026 02:35:09 GMT"
+                "title": "Gildo Insfrán, el caudillo que lleva tres décadas gobernando un rincón de Argentina",
+                "link": "https://elpais.com/argentina/2026-12-25/gildo-insfran-el-caudillo-que-lleva-tres-decadas-gobernando-un-rincon-de-argentina.html",
+                "date": "Fri, 25 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "El mayor desastre ambiental de Chile en el río que atraviesa Santiago desata la alarma por el consumo de agua y hortalizas",
-                "link": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html",
-                "date": "Thu, 24 Dec 2026 09:30:00 GMT"
+                "title": "“¿Santa me puede devolver a mi papá?”: la desolación de las familias que pasan esta Navidad separadas por el ICE",
+                "link": "https://elpais.com/us/migracion/2026-12-25/santa-me-puede-devolver-a-mi-papa-la-desolacion-de-las-familias-que-pasan-esta-navidad-separadas-por-el-ice.html",
+                "date": "Fri, 25 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Sergio-Jesús Rodríguez: “Tanto la jueza como los jóvenes que me detuvieron estaban desconcertados”",
-                "link": "https://elpais.com/mexico/2026-12-24/sergio-jesus-rodriguez-tanto-la-jueza-como-los-jovenes-que-me-detuvieron-estaban-desconcertados.html",
-                "date": "Thu, 24 Dec 2026 09:30:00 GMT"
+                "title": "Los exguerrilleros de las FARC, tras el asesinato de más de 500 de sus compañeros: “No podemos pasar el pesimismo a nuestros niños”",
+                "link": "https://elpais.com/america-colombia/2026-12-25/los-exguerrilleros-de-las-farc-tras-el-asesinato-de-mas-de-500-de-sus-companeros-no-podemos-pasar-el-pesimismo-a-nuestros-ninos.html",
+                "date": "Fri, 25 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "‘Quiz’ de Navidad: ¿reconoces estas películas de la temporada?",
-                "link": "https://elpais.com/us/2026-12-24/quiz-de-navidad-reconoces-estas-peliculas-de-la-temporada.html",
-                "date": "Thu, 24 Dec 2026 09:30:00 GMT"
+                "title": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+                "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
+                "date": "Thu, 24 Dec 2026 15:02:58 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-24"
+                "date": "2026-12-25"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
+            {
+                "title": "Aduana de Corea del Sur detecta hackeo con IA que expuso datos personales",
+                "link": "https://es.investing.com/news/economy-news/aduana-de-corea-del-sur-detecta-hackeo-con-ia-que-expuso-datos-personales-3974503",
+                "date": "2026-12-25 10:49:52"
+            },
+            {
+                "title": "China advierte de \"contramedidas\" ante las nuevas normas de exportación de chips de EE.UU.",
+                "link": "https://es.investing.com/news/economy-news/china-advierte-de-contramedidas-ante-las-nuevas-normas-de-exportacion-de-chips-de-eeuu-3974497",
+                "date": "2026-12-25 08:49:48"
+            },
+            {
+                "title": "El déficit presupuestario de Canadá se reduce en los primeros siete meses de 2026/27",
+                "link": "https://es.investing.com/news/economy-news/el-deficit-presupuestario-de-canada-se-reduce-en-los-primeros-siete-meses-de-202627-3974424",
+                "date": "2026-12-24 16:03:34"
+            },
             {
                 "title": "El BCE probablemente pausará las subidas de tipos en su próxima reunión",
                 "link": "https://es.investing.com/news/economy-news/el-bce-probablemente-pausara-las-subidas-de-tipos-en-su-proxima-reunion-3974224",
@@ -100,21 +115,6 @@
                 "title": "La inflación en EE.UU. se mantiene elevada y se prorroga la tregua comercial Washington-Pekín",
                 "link": "https://es.investing.com/news/economy-news/la-inflacion-en-eeuu-se-mantiene-elevada-y-se-prorroga-la-tregua-comercial-washingtonpekin-3974205",
                 "date": "2026-12-24 09:02:51"
-            },
-            {
-                "title": "Japón planea más que duplicar la emisión de bonos minoristas en 2027",
-                "link": "https://es.investing.com/news/economy-news/japon-planea-mas-que-duplicar-la-emision-de-bonos-minoristas-en-2027-3974121",
-                "date": "2026-12-24 01:26:57"
-            },
-            {
-                "title": "El Departamento de Energía de EE.UU. propone reglas para restringir equipos extranjeros en la red eléctrica",
-                "link": "https://es.investing.com/news/economy-news/el-departamento-de-energia-de-eeuu-propone-reglas-para-restringir-equipos-extranjeros-en-la-red-electrica-3974015",
-                "date": "2026-12-23 22:19:30"
-            },
-            {
-                "title": "EE.UU. y China acuerdan extender la tregua comercial seis meses más",
-                "link": "https://es.investing.com/news/economy-news/eeuu-y-china-acuerdan-extender-la-tregua-comercial-seis-meses-3973951",
-                "date": "2026-12-23 21:19:55"
             }
         ],
         "💶 Economía Europea (BCE)": [
@@ -148,14 +148,14 @@
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-24"
+                "date": "2026-12-25"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-24"
+                "date": "2026-12-25"
             }
         ]
     }
