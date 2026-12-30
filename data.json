@@ -2,6 +2,16 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
+                "title": "Ecuador: Más de 57.000 niños necesitan ayuda humanitaria por las inundaciones asociadas a El Niño",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542341",
+                "date": "Tue, 29 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "El Consejo de Seguridad de la ONU se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542340",
+                "date": "Tue, 29 Dec 2026 12:00:00 +0000"
+            },
+            {
                 "title": "Sudán: Los combates en la frontera con Etiopía amenazan con extender la guerra al Cuerno de África",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542339",
                 "date": "Mon, 28 Dec 2026 12:00:00 +0000"
@@ -15,106 +25,96 @@
                 "title": "Cuba: Guterres condena el ataque militar de Estados Unidos y afirma que viola el derecho internacional",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542337",
                 "date": "Mon, 28 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "La ONU moviliza ayuda en Ecuador ante las inundaciones por El Niño y un derrame de petróleo",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542336",
-                "date": "Sun, 27 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Navidad en Gaza: deseos de paz y justicia para todos",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542335",
-                "date": "Fri, 25 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Francia: el mito del presidente todopoderoso",
-                "link": "https://www.dw.com/es/francia-el-mito-del-presidente-todopoderoso/a-80314131?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-29"
+                "title": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
+                "link": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-30"
             },
             {
-                "title": "Zelenski advierte que Rusia prepara nuevos ataques masivos a Kiev",
-                "link": "https://www.dw.com/es/zelenski-advierte-que-rusia-prepara-nuevos-ataques-masivos-a-kiev/a-80314127?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-29"
+                "title": "Google confirma el robo de dos modelos de inteligencia artificial",
+                "link": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-30"
             },
             {
-                "title": "El ataque de Trump a Cuba desata temores sobre el futuro de Taiwán",
-                "link": "https://www.dw.com/es/el-ataque-de-trump-a-cuba-desata-temores-sobre-el-futuro-de-taiwán/a-80312844?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-29"
+                "title": "Tragedia en Leverkusen: derrumbe de edificio deja ocho muertos",
+                "link": "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-30"
             },
             {
-                "title": "Trump, bajo presión en EE. UU. por su ofensiva militar contra Cuba",
-                "link": "https://www.dw.com/es/trump-bajo-presión-en-ee-uu-por-su-ofensiva-militar-contra-cuba/a-80312351?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-29"
+                "title": "China en nuevos patrullajes cerca de atolón disputado con Filipinas",
+                "link": "https://www.dw.com/es/china-en-nuevos-patrullajes-cerca-de-atolón-disputado-con-filipinas/a-80318108?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-30"
             },
             {
-                "title": "La UE evita condenar el ataque de EE. UU. a Cuba y pide moderación",
-                "link": "https://www.dw.com/es/la-ue-evita-condenar-el-ataque-de-ee-uu-a-cuba-y-pide-moderación/a-80312058?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-29"
+                "title": "Corea del Norte acusa a Estados Unidos de violar la soberanía de Cuba",
+                "link": "https://www.dw.com/es/corea-del-norte-acusa-a-estados-unidos-de-violar-la-soberanía-de-cuba/a-80318107?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-30"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
-                "link": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
-                "date": "Tue, 29 Dec 2026 04:30:00 GMT"
+                "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+                "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+                "date": "Wed, 30 Dec 2026 06:51:40 GMT"
             },
             {
-                "title": "¿Cuba amenaza la seguridad de Estados Unidos? Cómo Trump ha ido fabricando el pretexto para un ataque militar a la isla",
-                "link": "https://elpais.com/america/2026-12-29/cuba-amenaza-la-seguridad-de-estados-unidos-como-trump-ha-ido-fabricando-el-pretexto-para-un-ataque-militar-a-la-isla.html",
-                "date": "Tue, 29 Dec 2026 04:30:00 GMT"
+                "title": "“Un ataque dirigido a Washington”: Trump reafirma su autoridad y usa Cuba como órdago a los demócratas",
+                "link": "https://elpais.com/america/2026-12-30/un-ataque-dirigido-a-washington-trump-reafirma-su-autoridad-y-usa-cuba-como-ordago-a-los-democratas.html",
+                "date": "Wed, 30 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba",
-                "link": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
-                "date": "Tue, 29 Dec 2026 04:30:00 GMT"
+                "title": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+                "link": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+                "date": "Wed, 30 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Ataque de EE UU a Cuba, en vivo | El Consejo de Seguridad de la ONU aborda este martes el ataque de Trump a La Habana",
-                "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-                "date": "Tue, 29 Dec 2026 14:40:11 GMT"
+                "title": "Roberto Veiga, sobre una propuesta de transición tras el ataque a Cuba: “Hay potencial social suficiente para asumir la reconstrucción”",
+                "link": "https://elpais.com/us/2026-12-30/roberto-veiga-sobre-una-propuesta-de-transicion-tras-el-ataque-a-cuba-hay-potencial-social-suficiente-para-asumir-la-reconstruccion.html",
+                "date": "Wed, 30 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Del “no iniciaré guerras” a bombardear países en tres continentes: el giro militar de Trump",
-                "link": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html",
-                "date": "Tue, 29 Dec 2026 04:30:01 GMT"
+                "title": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada",
+                "link": "https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html",
+                "date": "Wed, 30 Dec 2026 10:46:26 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "El Reino Unido dice que no puede apoyar los ataques militares de EE.UU. en Cuba",
-                "link": "https://es.investing.com/news/economy-news/el-reino-unido-dice-que-no-puede-apoyar-los-ataques-militares-de-eeuu-en-cuba-93CH-3975416",
-                "date": "2026-12-29 13:10:54"
+                "title": "La inflación en Portugal se modera hasta el 3,0% en diciembre",
+                "link": "https://es.investing.com/news/economy-news/la-inflacion-en-portugal-se-modera-hasta-el-30-en-diciembre-3975902",
+                "date": "2026-12-30 11:17:31"
             },
             {
-                "title": "Tensiones con Cuba, subida del petróleo y Fed: 5 claves de Wall Street",
-                "link": "https://es.investing.com/news/economy-news/tensiones-con-cuba-subida-del-petroleo-y-apuestas-sobre-tipos-de-la-fed-3975288",
-                "date": "2026-12-29 08:58:19"
+                "title": "Actas de la Fed, financiación de IA y ciberataques:  5 claves de Wall Street",
+                "link": "https://es.investing.com/news/economy-news/actas-de-la-fed-financiacion-de-ia-y-ciberataques-que-mueve-los-mercados-3975854",
+                "date": "2026-12-30 09:04:39"
             },
             {
-                "title": "La bolsa hoy: IBEX 35, Euro Dólar, ataque a Cuba, Fed y Oro",
-                "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ataque-a-cuba-fed-y-oro-3975270",
-                "date": "2026-12-29 07:21:59"
+                "title": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y  Bonos de EEUU",
+                "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823",
+                "date": "2026-12-30 07:45:03"
             },
             {
-                "title": "Finlandia comprará un sistema de radar antidrón por 80 millones de euros",
-                "link": "https://es.investing.com/news/economy-news/finlandia-comprara-un-sistema-de-radar-antidron-por-80-millones-de-euros-3975269",
-                "date": "2026-12-29 07:19:21"
+                "title": "China acusa a EE.UU. de amenazar la cadena de suministro de chips de Taiwán",
+                "link": "https://es.investing.com/news/economy-news/china-acusa-a-eeuu-de-amenazar-la-cadena-de-suministro-de-chips-de-taiwan-3975781",
+                "date": "2026-12-30 05:28:03"
             },
             {
-                "title": "Raúl Castro pide a su familia que lo maten antes de ser capturado por EE.UU.",
-                "link": "https://es.investing.com/news/economy-news/raul-castro-pide-a-su-familia-que-lo-maten-antes-de-ser-capturado-por-eeuu-3975258",
-                "date": "2026-12-29 07:06:36"
+                "title": "Rubio habló con el nieto de Castro tras el ataque de EE.UU. a Cuba",
+                "link": "https://es.investing.com/news/economy-news/rubio-hablo-con-el-nieto-de-castro-tras-el-ataque-de-eeuu-a-cuba-3975753",
+                "date": "2026-12-30 02:09:46"
             }
         ],
         "💶 Economía Europea (BCE)": [
@@ -148,14 +148,14 @@
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         ]
     }
