@@ -2,6 +2,21 @@
     "Política, Geopolítica y Macroeconomía": {
         "🌎 Global (ONU)": [
             {
+                "title": "Líbano: La ONU inicia la retirada de sus cascos azules tras casi medio siglo de presencia en el país",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542343",
+                "date": "Wed, 30 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "Cuba: Expertos independientes advierten que ningún Estado está a salvo si las potencias pueden  “derrocar gobiernos a su antojo”",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542344",
+                "date": "Wed, 30 Dec 2026 12:00:00 +0000"
+            },
+            {
+                "title": "El brote de ébola supera los 14.000 casos y las 7000 muertes en la República Democrática del Congo",
+                "link": "https://news.un.org/feed/view/es/story/2026/12/1542342",
+                "date": "Wed, 30 Dec 2026 12:00:00 +0000"
+            },
+            {
                 "title": "Ecuador: Más de 57.000 niños necesitan ayuda humanitaria por las inundaciones asociadas a El Niño",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542341",
                 "date": "Tue, 29 Dec 2026 12:00:00 +0000"
@@ -10,111 +25,96 @@
                 "title": "El Consejo de Seguridad de la ONU se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
                 "link": "https://news.un.org/feed/view/es/story/2026/12/1542340",
                 "date": "Tue, 29 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Sudán: Los combates en la frontera con Etiopía amenazan con extender la guerra al Cuerno de África",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542339",
-                "date": "Mon, 28 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "El aumento de los ataques contra las personas LGBTIQ+ nos perjudica a todos",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542338",
-                "date": "Mon, 28 Dec 2026 12:00:00 +0000"
-            },
-            {
-                "title": "Cuba: Guterres condena el ataque militar de Estados Unidos y afirma que viola el derecho internacional",
-                "link": "https://news.un.org/feed/view/es/story/2026/12/1542337",
-                "date": "Mon, 28 Dec 2026 12:00:00 +0000"
             }
         ],
         "🇪🇺 Europa (DW Español)": [
             {
-                "title": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
-                "link": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-30"
+                "title": "Pese a violar la tregua: Rusia y Ucrania intercambian 350 prisioneros",
+                "link": "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-31"
             },
             {
-                "title": "Google confirma el robo de dos modelos de inteligencia artificial",
-                "link": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-30"
+                "title": "Trump anuncia arancel del 15 % a las importaciones de cobre",
+                "link": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-31"
             },
             {
-                "title": "Tragedia en Leverkusen: derrumbe de edificio deja ocho muertos",
-                "link": "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-30"
+                "title": "Irán informa que 13 barcos impactaron minas en el estrecho de Ormuz",
+                "link": "https://www.dw.com/es/irán-informa-que-13-barcos-impactaron-minas-en-el-estrecho-de-ormuz/a-80324161?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-31"
             },
             {
-                "title": "China en nuevos patrullajes cerca de atolón disputado con Filipinas",
-                "link": "https://www.dw.com/es/china-en-nuevos-patrullajes-cerca-de-atolón-disputado-con-filipinas/a-80318108?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-30"
+                "title": "Autoridades indias temen unos 60 muertos tras avalancha en Cachemira",
+                "link": "https://www.dw.com/es/autoridades-indias-temen-unos-60-muertos-tras-avalancha-en-cachemira/a-80324350?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-31"
             },
             {
-                "title": "Corea del Norte acusa a Estados Unidos de violar la soberanía de Cuba",
-                "link": "https://www.dw.com/es/corea-del-norte-acusa-a-estados-unidos-de-violar-la-soberanía-de-cuba/a-80318107?maca=spa-rss-sp-all-1122-rdf",
-                "date": "2026-12-30"
+                "title": "Accidente de autobús en Turquía deja 23 muertos y 25 heridos",
+                "link": "https://www.dw.com/es/accidente-de-autobús-en-turquía-deja-23-muertos-y-25-heridos/a-80324053?maca=spa-rss-sp-all-1122-rdf",
+                "date": "2026-12-31"
             }
         ],
         "🌎 América (El País)": [
             {
-                "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
-                "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-                "date": "Wed, 30 Dec 2026 06:51:40 GMT"
+                "title": "Cuba, un ejército con armas soviéticas y envejecidas frente al de Estados Unidos, el gran coloso militar",
+                "link": "https://elpais.com/america/2026-12-31/cuba-un-ejercito-con-armas-sovieticas-y-envejecidas-frente-al-de-estados-unidos-el-gran-coloso-militar.html",
+                "date": "Thu, 31 Dec 2026 04:30:00 GMT"
             },
             {
-                "title": "“Un ataque dirigido a Washington”: Trump reafirma su autoridad y usa Cuba como órdago a los demócratas",
-                "link": "https://elpais.com/america/2026-12-30/un-ataque-dirigido-a-washington-trump-reafirma-su-autoridad-y-usa-cuba-como-ordago-a-los-democratas.html",
-                "date": "Wed, 30 Dec 2026 09:30:00 GMT"
+                "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+                "link": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+                "date": "Thu, 31 Dec 2026 08:00:23 GMT"
             },
             {
-                "title": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
-                "link": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
-                "date": "Wed, 30 Dec 2026 09:30:00 GMT"
+                "title": "Diez cubanos, diez miradas sobre el ataque: “¿Entran los Estados Unidos o continúan los dictadores en el poder?”",
+                "link": "https://elpais.com/us/2026-12-31/diez-cubanos-diez-miradas-sobre-el-ataque-entran-los-estados-unidos-o-continuan-los-dictadores-en-el-poder.html",
+                "date": "Thu, 31 Dec 2026 09:30:00 GMT"
             },
             {
-                "title": "Roberto Veiga, sobre una propuesta de transición tras el ataque a Cuba: “Hay potencial social suficiente para asumir la reconstrucción”",
-                "link": "https://elpais.com/us/2026-12-30/roberto-veiga-sobre-una-propuesta-de-transicion-tras-el-ataque-a-cuba-hay-potencial-social-suficiente-para-asumir-la-reconstruccion.html",
-                "date": "Wed, 30 Dec 2026 09:30:00 GMT"
+                "title": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
+                "link": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+                "date": "Thu, 31 Dec 2026 11:09:22 GMT"
             },
             {
-                "title": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada",
-                "link": "https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html",
-                "date": "Wed, 30 Dec 2026 10:46:26 GMT"
+                "title": "Jenniffer González Colón, gobernadora de Puerto Rico: “Trump acaba de darle una luz de esperanza grande al pueblo cubano”",
+                "link": "https://elpais.com/us/2026-12-31/jenniffer-gonzalez-colon-gobernadora-de-puerto-rico-trump-acaba-de-darle-una-luz-de-esperanza-grande-al-pueblo-cubano.html",
+                "date": "Thu, 31 Dec 2026 09:30:00 GMT"
             }
         ],
         "🌏 Asia-Pacífico (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-30"
+                "date": "2026-12-31"
             }
         ]
     },
     "Inversión, Finanzas y Mercados": {
         "🏦 Bancos Centrales (Investing)": [
             {
-                "title": "La inflación en Portugal se modera hasta el 3,0% en diciembre",
-                "link": "https://es.investing.com/news/economy-news/la-inflacion-en-portugal-se-modera-hasta-el-30-en-diciembre-3975902",
-                "date": "2026-12-30 11:17:31"
+                "title": "Por qué TD Cowen dice que 2027 comienza con 10 preguntas de política monetaria y poca certeza",
+                "link": "https://es.investing.com/news/economy-news/por-que-td-cowen-dice-que-2027-comienza-con-10-preguntas-de-politica-monetaria-y-poca-certeza-3976586",
+                "date": "2026-12-31 12:43:08"
             },
             {
-                "title": "Actas de la Fed, financiación de IA y ciberataques:  5 claves de Wall Street",
-                "link": "https://es.investing.com/news/economy-news/actas-de-la-fed-financiacion-de-ia-y-ciberataques-que-mueve-los-mercados-3975854",
-                "date": "2026-12-30 09:04:39"
+                "title": "Morgan Stanley prevé tres subidas de tipos de la Fed en 2027",
+                "link": "https://es.investing.com/news/economy-news/morgan-stanley-preve-tres-subidas-de-tipos-de-la-fed-en-2027-3976555",
+                "date": "2026-12-31 11:38:26"
             },
             {
-                "title": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y  Bonos de EEUU",
-                "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823",
-                "date": "2026-12-30 07:45:03"
+                "title": "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
+                "link": "https://es.investing.com/news/economy-news/halcones-de-la-fed-tensiones-con-iran-y-aranceles-al-cobre-que-mueve-los-mercados-3976486",
+                "date": "2026-12-31 09:01:12"
             },
             {
-                "title": "China acusa a EE.UU. de amenazar la cadena de suministro de chips de Taiwán",
-                "link": "https://es.investing.com/news/economy-news/china-acusa-a-eeuu-de-amenazar-la-cadena-de-suministro-de-chips-de-taiwan-3975781",
-                "date": "2026-12-30 05:28:03"
+                "title": "China aprueba ley financiera para proteger a inversores y frenar actividad ilegal",
+                "link": "https://es.investing.com/news/economy-news/china-aprueba-ley-financiera-para-proteger-a-inversores-y-frenar-actividad-ilegal-3976480",
+                "date": "2026-12-31 08:53:37"
             },
             {
-                "title": "Rubio habló con el nieto de Castro tras el ataque de EE.UU. a Cuba",
-                "link": "https://es.investing.com/news/economy-news/rubio-hablo-con-el-nieto-de-castro-tras-el-ataque-de-eeuu-a-cuba-3975753",
-                "date": "2026-12-30 02:09:46"
+                "title": "China condena la ley de EE.UU. que excluye sus coches hasta 2042",
+                "link": "https://es.investing.com/news/economy-news/trump-firma-una-ley-que-prohibe-los-coches-chinos-en-el-mercado-de-eeuu-3976411",
+                "date": "2026-12-31 04:20:50"
             }
         ],
         "💶 Economía Europea (BCE)": [
@@ -148,14 +148,14 @@
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-30"
+                "date": "2026-12-31"
             }
         ],
         "📊 Wall Street & Global (CNBC)": [
             {
                 "title": "⚠️ Actualizando datos. Fuente temporalmente no disponible.",
                 "link": "#",
-                "date": "2026-12-30"
+                "date": "2026-12-31"
             }
         ]
     }
